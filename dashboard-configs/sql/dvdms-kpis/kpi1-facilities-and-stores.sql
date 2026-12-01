@@ -1,12 +1,29 @@
 -- KPI 1: Facilities and Stores
 WITH
+  -- The dashboard Date filter, with today (IST) as the fallback when it is left
+  -- blank, so the card still returns a result instead of refusing to run. The
+  -- optional-clause brackets below are what make the parameter optional; every date
+  -- reference in this query must read this CTE, because one direct use of the
+  -- variable anywhere -- comments included -- makes Metabase demand a value again.
+  params AS (
+    SELECT
+      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS report_date
+    FROM
+      (
+        SELECT
+          NULL::DATE AS d
+        [[UNION ALL SELECT {{report_date}}::DATE]]
+      ) supplied
+  ),
   -- The reporting day, in IST. day_end is the exclusive upper bound, so every window
   -- below ends at midnight IST after the selected date and the card is reproducible
   -- for any past date instead of drifting with NOW().
   bounds AS (
     SELECT
-      ({{report_date}}::DATE)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_start,
-      ({{report_date}}::DATE + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_end
+      (p.report_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_start,
+      (p.report_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_end
+    FROM
+      params p
   ),
   activity AS (
     -- Facility-scoped EMR writes in the last 30 days
@@ -113,7 +130,7 @@ SELECT
   -- eAushadhi's store type (sststrTypeName) is only read from the lookup API to group
   -- the store picker; the store mapping never persists it, so STORE_TYPE and
   -- PARENT_STORE_TYPE stay NULL until that mapping writes the type into meta.
-  st.meta ->> 'store_type' AS "STORE_TYPE",
+  st.meta ->> 'sststrTypeName' AS "STORE_TYPE",
   CASE
     WHEN st.id IS NULL THEN NULL
     WHEN EXISTS (
@@ -148,7 +165,7 @@ SELECT
   END AS "STORE_ACTIVE_STATUS",
   sp.eaushadhi_warehouse_id AS "PARENT_STORE_ID",
   sp.eaushadhi_warehouse_name AS "PARENT_STORE_NAME",
-  st.meta ->> 'parent_store_type' AS "PARENT_STORE_TYPE",
+  st.meta ->> 'parentTypeName' AS "PARENT_STORE_TYPE",
   COALESCE(dc.active_ddc_count, 0) AS "ACTIVE_DDC_COUNT",
   COALESCE(dc.total_ddc_count - dc.active_ddc_count, 0) AS "INACTIVE_DDC_COUNT",
   COALESCE(dc.total_ddc_count, 0) AS "TOTAL_DDC_COUNT"

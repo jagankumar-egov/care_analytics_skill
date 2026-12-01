@@ -1,12 +1,29 @@
 -- KPI 2: Active DDCs
 WITH
+  -- The dashboard Date filter, with today (IST) as the fallback when it is left
+  -- blank, so the card still returns a result instead of refusing to run. The
+  -- optional-clause brackets below are what make the parameter optional; every date
+  -- reference in this query must read this CTE, because one direct use of the
+  -- variable anywhere -- comments included -- makes Metabase demand a value again.
+  params AS (
+    SELECT
+      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS dispense_date
+    FROM
+      (
+        SELECT
+          NULL::DATE AS d
+        [[UNION ALL SELECT {{dispense_date}}::DATE]]
+      ) supplied
+  ),
   -- The reporting day, in IST. day_end is the exclusive upper bound, so every window
   -- below ends at midnight IST after the selected date and the card is reproducible
   -- for any past date instead of drifting with NOW().
   bounds AS (
     SELECT
-      ({{dispense_date}}::DATE)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_start,
-      ({{dispense_date}}::DATE + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_end
+      (p.dispense_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_start,
+      (p.dispense_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_end
+    FROM
+      params p
   ),
   dispenses AS (
     SELECT
@@ -16,7 +33,7 @@ WITH
       -- eAushadhi's store type (sststrTypeName) is only read from the lookup API to
       -- group the store picker; the store mapping never persists it, so STORE_TYPE
       -- stays NULL until that mapping writes the type into meta.
-      st.meta ->> 'store_type' AS store_type,
+      st.meta ->> 'sststrTypeName' AS store_type,
       md.location_id,
       l.name AS location_name,
       md.created_by_id,
@@ -54,8 +71,10 @@ WITH
       md.deleted = FALSE
       AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')
       [[AND st.eaushadhi_store_id = {{store_id}}]]
-      -- Mandatory: no [[ ]], so Metabase requires the parameter.
-      AND (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE = {{dispense_date}}
+      -- The reporting day: whatever the Date filter holds, else today in IST.
+      AND (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE = (
+        SELECT dispense_date FROM params
+      )
   ),
   active_users AS (
     -- Same rule as KPI 1: any EMR write in the last 7 days

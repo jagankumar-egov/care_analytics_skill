@@ -1,5 +1,20 @@
 -- KPI 7: Internal Transfers
 WITH
+  -- The dashboard Date filter, with today (IST) as the fallback when it is left
+  -- blank, so the card still returns a result instead of refusing to run. The
+  -- optional-clause brackets below are what make the parameter optional; every date
+  -- reference in this query must read this CTE, because one direct use of the
+  -- variable anywhere -- comments included -- makes Metabase demand a value again.
+  params AS (
+    SELECT
+      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS transfer_date
+    FROM
+      (
+        SELECT
+          NULL::DATE AS d
+        [[UNION ALL SELECT {{transfer_date}}::DATE]]
+      ) supplied
+  ),
   -- NOTE: the ledger CTEs below deliberately mirror
   -- care/emr/resources/inventory/inventory_item/sync_inventory_item.py, which is what
   -- computes emr_inventoryitem.net_content. Do NOT add `deleted = FALSE` filters or
@@ -177,8 +192,10 @@ WHERE
   sd.deleted = FALSE
   AND sd.status = 'completed'
   [[AND st.eaushadhi_store_id = {{store_id}}]]
-  -- Mandatory: no [[ ]], so Metabase requires the parameter.
-  AND (sd.created_date AT TIME ZONE 'Asia/Kolkata')::DATE = {{transfer_date}}
+  -- The reporting day: whatever the Date filter holds, else today in IST.
+  AND (sd.created_date AT TIME ZONE 'Asia/Kolkata')::DATE = (
+    SELECT transfer_date FROM params
+  )
   -- Matches either side of the transfer, as in the existing card
   [[AND {{location_name}} IN (fl.name, tl.name)]]
 ORDER BY

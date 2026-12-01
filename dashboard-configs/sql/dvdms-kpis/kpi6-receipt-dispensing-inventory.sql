@@ -6,7 +6,8 @@
 --   in this query. Point the editor at the CARE Postgres database (Metabase db id 2).
 --
 -- PARAMETERS
---   report_date  required  date   reporting day, interpreted in Asia/Kolkata
+--   report_date  optional  date   reporting day, interpreted in Asia/Kolkata;
+--                                  blank falls back to today in Asia/Kolkata
 --   store_id     optional  text   eAushadhi store id
 --
 -- COLUMN GRAIN -- read before comparing the three quantity columns:
@@ -22,6 +23,21 @@
 --   restricted to products that have a DVDMS product mapping. Products with no mapping
 --   therefore contribute to neither -- received will not tie out to issued + available.
 WITH
+  -- The dashboard Date filter, with today (IST) as the fallback when it is left
+  -- blank, so the card still returns a result instead of refusing to run. The
+  -- optional-clause brackets below are what make the parameter optional; every date
+  -- reference in this query must read this CTE, because one direct use of the
+  -- variable anywhere -- comments included -- makes Metabase demand a value again.
+  params AS (
+    SELECT
+      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS report_date
+    FROM
+      (
+        SELECT
+          NULL::DATE AS d
+        [[UNION ALL SELECT {{report_date}}::DATE]]
+      ) supplied
+  ),
   product_drug AS (
     -- Each CARE product's DVDMS drug for the institute, most used mapping first
     -- (as _find_product_mapping), so a product is counted under one drug only
@@ -43,7 +59,9 @@ WITH
   ),
   bounds AS (
     SELECT
-      ({{report_date}}::DATE + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_end
+      (p.report_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_end
+    FROM
+      params p
   ),
   -- NOTE: the ledger CTEs below deliberately mirror
   -- care/emr/resources/inventory/inventory_item/sync_inventory_item.py, which is what
@@ -163,7 +181,9 @@ WITH
       rid.deleted = FALSE
       AND rid.status <> 'REVERSED'
       -- Cumulative: everything received on or before the reporting day
-      AND (rid.created_date AT TIME ZONE 'Asia/Kolkata')::DATE <= {{report_date}}
+      AND (rid.created_date AT TIME ZONE 'Asia/Kolkata')::DATE <= (
+        SELECT report_date FROM params
+      )
     GROUP BY
       ir.institute_id,
       iir.drug_id
@@ -189,7 +209,9 @@ WITH
       md.deleted = FALSE
       AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')
       -- Cumulative: everything issued on or before the reporting day
-      AND (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE <= {{report_date}}
+      AND (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE <= (
+        SELECT report_date FROM params
+      )
     GROUP BY
       pd.institute_id,
       pd.eaushadhi_drug_id

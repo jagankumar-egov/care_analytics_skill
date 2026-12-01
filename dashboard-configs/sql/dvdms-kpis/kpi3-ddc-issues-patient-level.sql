@@ -1,6 +1,22 @@
 
 
 -- KPI 3: Active DDC Issues (Patient Level)
+WITH
+  -- The dashboard Date filter, with today (IST) as the fallback when it is left
+  -- blank, so the card still returns a result instead of refusing to run. The
+  -- optional-clause brackets below are what make the parameter optional; every date
+  -- reference in this query must read this CTE, because one direct use of the
+  -- variable anywhere -- comments included -- makes Metabase demand a value again.
+  params AS (
+    SELECT
+      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS dispense_date
+    FROM
+      (
+        SELECT
+          NULL::DATE AS d
+        [[UNION ALL SELECT {{dispense_date}}::DATE]]
+      ) supplied
+  )
 SELECT
   st.eaushadhi_store_id AS "STORE_ID",
   st.eaushadhi_store_name AS "STORE_NAME",
@@ -102,8 +118,10 @@ WHERE
   md.deleted = FALSE
   AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')
   [[AND st.eaushadhi_store_id = {{store_id}}]]
-  -- Mandatory: no [[ ]], so Metabase requires the parameter.
-  AND (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE = {{dispense_date}}
+  -- The reporting day: whatever the Date filter holds, else today in IST.
+  AND (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE = (
+    SELECT dispense_date FROM params
+  )
   -- Optional: the DDC counter, matched by name as in KPI 7
   [[AND l.name = {{location_name}}]]
 -- One row per prescription per DDC; dispenses with no prescription are grouped per

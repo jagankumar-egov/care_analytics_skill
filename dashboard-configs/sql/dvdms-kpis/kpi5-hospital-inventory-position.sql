@@ -1,10 +1,27 @@
 -- KPI 5: Hospital Inventory Position (CARE System)
 WITH
+  -- The dashboard Date filter, with today (IST) as the fallback when it is left
+  -- blank, so the card still returns a result instead of refusing to run. The
+  -- optional-clause brackets below are what make the parameter optional; every date
+  -- reference in this query must read this CTE, because one direct use of the
+  -- variable anywhere -- comments included -- makes Metabase demand a value again.
+  params AS (
+    SELECT
+      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS report_date
+    FROM
+      (
+        SELECT
+          NULL::DATE AS d
+        [[UNION ALL SELECT {{report_date}}::DATE]]
+      ) supplied
+  ),
   -- The reporting day, in IST. day_end is the exclusive upper bound: the position
   -- reported below is the one at the close of that day.
   bounds AS (
     SELECT
-      ({{report_date}}::DATE + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_end
+      (p.report_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS day_end
+    FROM
+      params p
   ),
   -- NOTE: the ledger CTEs below deliberately mirror
   -- care/emr/resources/inventory/inventory_item/sync_inventory_item.py, which is what
