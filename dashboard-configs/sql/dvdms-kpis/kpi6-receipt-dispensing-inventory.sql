@@ -8,7 +8,7 @@
 -- PARAMETERS
 --   report_date  optional  date   reporting day, interpreted in Asia/Kolkata;
 --                                  blank falls back to today in Asia/Kolkata
---   store_id     optional  text   eAushadhi store id
+--   store_id     required  text   eAushadhi store id
 --
 -- COLUMN GRAIN -- read before comparing the three quantity columns:
 --   QUANTITY_RECEIVED_FROM_DVDMS  cumulative, on/before report_date
@@ -298,7 +298,9 @@ FROM
   ) sp ON TRUE
 WHERE
   TRUE
-  [[AND st.eaushadhi_store_id = {{store_id}}]]
+  -- Mandatory: no optional-clause brackets, so Metabase requires a store
+  -- before the card runs.
+  AND st.eaushadhi_store_id = {{store_id}}
 ORDER BY
   "STORE_NAME",
   "DRUG_NAME";

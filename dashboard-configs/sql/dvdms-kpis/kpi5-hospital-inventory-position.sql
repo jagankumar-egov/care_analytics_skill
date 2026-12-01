@@ -240,7 +240,10 @@ FROM
 WHERE
   f.deleted = FALSE
   AND f.is_active = TRUE
-  AND f.is_public = TRUE [[AND st.eaushadhi_store_id = {{store_id}}]]
+  AND f.is_public = TRUE
+  -- Mandatory: no optional-clause brackets, so Metabase requires a store
+  -- before the card runs.
+  AND st.eaushadhi_store_id = {{store_id}}
 GROUP BY
   f.id,
   st.eaushadhi_store_id,

@@ -191,7 +191,9 @@ FROM
 WHERE
   sd.deleted = FALSE
   AND sd.status = 'completed'
-  [[AND st.eaushadhi_store_id = {{store_id}}]]
+  -- Mandatory: no optional-clause brackets, so Metabase requires a store
+  -- before the card runs.
+  AND st.eaushadhi_store_id = {{store_id}}
   -- The reporting day: whatever the Date filter holds, else today in IST.
   AND (sd.created_date AT TIME ZONE 'Asia/Kolkata')::DATE = (
     SELECT transfer_date FROM params

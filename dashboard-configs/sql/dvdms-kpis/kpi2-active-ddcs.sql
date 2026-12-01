@@ -70,7 +70,9 @@ WITH
     WHERE
       md.deleted = FALSE
       AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')
-      [[AND st.eaushadhi_store_id = {{store_id}}]]
+      -- Mandatory: no optional-clause brackets, so Metabase requires a store
+      -- before the card runs.
+      AND st.eaushadhi_store_id = {{store_id}}
       -- The reporting day: whatever the Date filter holds, else today in IST.
       AND (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE = (
         SELECT dispense_date FROM params
