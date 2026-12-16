@@ -203,12 +203,14 @@ WITH
   )
 SELECT
   st.eaushadhi_store_id AS "STORE_ID",
-  -- eAushadhi's store type (sststrTypeName) is only read from the lookup API to group
-  -- the store picker; the store mapping never persists it, so STORE_TYPE stays NULL
-  -- until that mapping writes the type into meta.
-  st.meta ->> 'store_type' AS "STORE_TYPE",
+  st.eaushadhi_store_name AS "STORE_NAME",
+  -- The store mapping DOES persist eAushadhi's store type, under meta.sststrTypeName
+  -- (written by storeMeta() in care_dvdms_fe's DvdmsConfigurePage). There is no
+  -- 'store_type' key in meta -- reading one is why this column came back empty.
+  st.meta ->> 'sststrTypeName' AS "STORE_TYPE",
   -- The DDC counter the dispense happened at, as in KPI 2
   l.name AS "DDC_NAME",
+  f.name AS "FACILITY_NAME",
   mrp.meta ->> 'eaushadhi_prescription_id' AS "PRESCRIPTION_ID",
   (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS "DISPENSE_DATE",
   uhid.value AS "PATIENT_UHID",
@@ -236,24 +238,18 @@ FROM
   JOIN scope sc ON sc.facility_id = f.id
   JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id
   AND inst.deleted = FALSE
-  -- Dispenses happen at DDC counters, so each one is attributed to the
-  -- institute's store (default first), as in KPI 2
-  JOIN LATERAL (
-    SELECT
-      s2.eaushadhi_store_id,
-      s2.eaushadhi_store_name,
-      s2.meta
-    FROM
-      care_dvdms_dvdmsstore s2
-    WHERE
-      s2.institute_id = inst.id
-      AND s2.deleted = FALSE
-    ORDER BY
-      s2.is_default DESC,
-      s2.id
-    LIMIT
-      1
-  ) st ON TRUE
+  -- STORE_ID, STORE_NAME and STORE_TYPE come from the store mapped to the DISPENSING
+  -- LOCATION, not from the institute's default store -- same rule as KPI 2.
+  -- care_dvdms_dvdmsstore is UNIQUE on (institute, location) WHERE deleted = FALSE,
+  -- so this matches at most one row; no LATERAL + LIMIT 1 is needed to hold the
+  -- fan-out at one.
+  -- LEFT, not INNER, on purpose: a DDC that dispensed but has no store mapping must
+  -- still appear. An INNER join would silently drop its rows, understating exactly
+  -- what this card reports. Those rows carry a NULL STORE_ID.
+  LEFT JOIN care_dvdms_dvdmsstore st
+    ON st.location_id = md.location_id
+    AND st.institute_id = inst.id
+    AND st.deleted = FALSE
   JOIN emr_inventoryitem ii ON ii.id = md.item_id
   AND ii.deleted = FALSE
   JOIN emr_product pr ON pr.id = ii.product_id

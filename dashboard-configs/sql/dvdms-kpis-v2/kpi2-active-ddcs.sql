@@ -53,6 +53,7 @@ WITH
   scope AS (
     SELECT
       f.id AS facility_id,
+      f.name AS facility_name,
       i.id AS institute_id
     FROM
       facility_facility f
@@ -80,6 +81,7 @@ WITH
     SELECT
       l.id,
       l.facility_id,
+      sc.facility_name,
       l.name
     FROM
       emr_facilitylocation l
@@ -108,6 +110,7 @@ WITH
       st.meta ->> 'sststrTypeName' AS store_type,
       md.location_id,
       l.name AS location_name,
+      l.facility_name,
       md.created_by_id,
       (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS dispense_date
     FROM
@@ -116,25 +119,17 @@ WITH
       JOIN scope sc ON sc.facility_id = l.facility_id
       JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id
       AND inst.deleted = FALSE
-      -- Dispenses happen at DDC counters, not at the store's own location, so
-      -- each dispense is attributed to the institute's store (default first, as in KPI 1)
-      JOIN LATERAL (
-        SELECT
-          s2.id,
-          s2.eaushadhi_store_id,
-          s2.eaushadhi_store_name,
-          s2.meta
-        FROM
-          care_dvdms_dvdmsstore s2
-        WHERE
-          s2.institute_id = inst.id
-          AND s2.deleted = FALSE
-        ORDER BY
-          s2.is_default DESC,
-          s2.id
-        LIMIT
-          1
-      ) st ON TRUE
+      -- STORE_ID and STORE_TYPE come from the store mapped to the DISPENSING
+      -- LOCATION, not from the institute's default store. care_dvdms_dvdmsstore is
+      -- UNIQUE on (institute, location) WHERE deleted = FALSE, so this matches at
+      -- most one row -- no LATERAL + LIMIT 1 is needed to hold the fan-out at one.
+      -- LEFT, not INNER, on purpose: a DDC that dispensed but has no store mapping
+      -- must still appear. An INNER join would silently drop its dispensing activity,
+      -- which is the very thing this card counts. Those rows carry a NULL STORE_ID.
+      LEFT JOIN care_dvdms_dvdmsstore st
+        ON st.location_id = md.location_id
+        AND st.institute_id = inst.id
+        AND st.deleted = FALSE
     WHERE
       md.deleted = FALSE
       AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')
@@ -162,6 +157,7 @@ SELECT
   d.eaushadhi_store_name AS "STORE_NAME",
   d.store_type AS "STORE_TYPE",
   d.location_name AS "DDC_NAME",
+  d.facility_name AS "FACILITY_NAME",
   u.username AS "USER_ID",
   -- Falls back to the username for accounts with no first/last name
   COALESCE(NULLIF(TRIM(CONCAT_WS(' ', u.first_name, u.last_name)), ''), u.username) AS "USER_NAME",
@@ -183,14 +179,20 @@ GROUP BY
   d.store_type,
   d.location_id,
   d.location_name,
+  d.facility_name,
   u.id,
   au.created_by_id,
   d.dispense_date
 ORDER BY
+  "FACILITY_NAME",
   "STORE_NAME",
   "DDC_NAME",
   "DISPENSE_DATE" DESC,
   "USER_NAME",
+  -- location_id, not just DDC_NAME: a CARE location name is only unique within a
+  -- facility, so the name alone does not totally order the rows and OFFSET paging
+  -- could repeat or skip one.
+  d.location_id,
   u.id
 LIMIT
   (SELECT lim FROM page)
