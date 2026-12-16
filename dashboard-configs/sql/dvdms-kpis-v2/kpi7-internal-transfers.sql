@@ -194,14 +194,12 @@ WITH
 SELECT
   st.eaushadhi_store_id AS "STORE_ID",
   (sd.created_date AT TIME ZONE 'Asia/Kolkata')::DATE AS "TRANSFER_DATE",
-  -- FROM_STORE / TO_STORE stay the CARE location names (the counter or sub-store the
-  -- stock actually moved between). The two columns beside them are the DVDMS store
-  -- each of those locations is mapped to, which is how the same transfer is named in
-  -- eAushadhi. Either can be NULL -- see the join below.
-  fl.name AS "FROM_STORE",
-  fst.eaushadhi_store_name AS "FROM_DVDMS_STORE_NAME",
-  tl.name AS "TO_STORE",
-  tst.eaushadhi_store_name AS "TO_DVDMS_STORE_NAME",
+  -- Both sides are named as DVDMS names them, not as CARE does: each is the
+  -- eaushadhi_store_name of the store that side's LOCATION is mapped to. NULL when
+  -- that location has no store mapping -- a blank cell here means "unmapped", it does
+  -- not mean the transfer did not happen. See the join below.
+  fst.eaushadhi_store_name AS "FROM_STORE",
+  tst.eaushadhi_store_name AS "TO_STORE",
   pk.name AS "PRODUCT",
   drug.name AS "DRUG_NAME",
   sd.supplied_item_quantity AS "QUANTITY",
@@ -293,8 +291,11 @@ WHERE
   -- predicate that drives the scan rather than a filter applied after it.
   AND sd.created_date >= (SELECT t0 FROM win)
   AND sd.created_date < (SELECT t1 FROM win)
-  -- Matches either side of the transfer, as in the existing card
-  [[AND {{location_name}} IN (fl.name, tl.name)]]
+  -- Matches either side of the transfer. Both namespaces are accepted on purpose:
+  -- FROM_STORE / TO_STORE now display the DVDMS store name, so filtering had to accept
+  -- the value a reader can actually see on the card, while the CARE location names
+  -- stay matchable so saved filters and older links keep working.
+  [[AND {{location_name}} IN (fl.name, tl.name, fst.eaushadhi_store_name, tst.eaushadhi_store_name)]]
 ORDER BY
   sd.created_date DESC,
   sd.id DESC
