@@ -194,8 +194,14 @@ WITH
 SELECT
   st.eaushadhi_store_id AS "STORE_ID",
   (sd.created_date AT TIME ZONE 'Asia/Kolkata')::DATE AS "TRANSFER_DATE",
+  -- FROM_STORE / TO_STORE stay the CARE location names (the counter or sub-store the
+  -- stock actually moved between). The two columns beside them are the DVDMS store
+  -- each of those locations is mapped to, which is how the same transfer is named in
+  -- eAushadhi. Either can be NULL -- see the join below.
   fl.name AS "FROM_STORE",
+  fst.eaushadhi_store_name AS "FROM_DVDMS_STORE_NAME",
   tl.name AS "TO_STORE",
+  tst.eaushadhi_store_name AS "TO_DVDMS_STORE_NAME",
   pk.name AS "PRODUCT",
   drug.name AS "DRUG_NAME",
   sd.supplied_item_quantity AS "QUANTITY",
@@ -236,6 +242,21 @@ FROM
     LIMIT
       1
   ) st ON TRUE
+  -- The DVDMS store each SIDE of the transfer is mapped to, resolved from the
+  -- location itself -- the same rule as KPI 2/3/4. care_dvdms_dvdmsstore is UNIQUE on
+  -- (institute, location) WHERE deleted = FALSE, so each of these matches at most one
+  -- row and neither can fan one transfer out into duplicate rows.
+  -- LEFT, not INNER, on purpose: an unmapped location must not make the whole transfer
+  -- vanish from the card. Its DVDMS name simply comes back NULL while the CARE
+  -- location name beside it still identifies the side.
+  LEFT JOIN care_dvdms_dvdmsstore fst
+    ON fst.location_id = fl.id
+    AND fst.institute_id = inst.id
+    AND fst.deleted = FALSE
+  LEFT JOIN care_dvdms_dvdmsstore tst
+    ON tst.location_id = tl.id
+    AND tst.institute_id = inst.id
+    AND tst.deleted = FALSE
   LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id
   AND sii.deleted = FALSE
   JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)
