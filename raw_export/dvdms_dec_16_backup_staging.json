@@ -1,7 +1,7 @@
 {
   "description": null,
   "archived": false,
-  "view_count": 62,
+  "view_count": 86,
   "collection_position": null,
   "dashcards": [
     {
@@ -12,10 +12,10 @@
       "action_id": null,
       "collection_authority_level": null,
       "card": {
-        "cache_invalidated_at": "2026-12-04T11:25:04.904826Z",
+        "cache_invalidated_at": "2026-12-17T04:36:27.007253Z",
         "description": null,
         "archived": false,
-        "view_count": 71,
+        "view_count": 78,
         "collection_position": null,
         "source_card_id": null,
         "table_id": null,
@@ -509,22 +509,22 @@
             "display_name": "ACTIVE_DDC_COUNT",
             "fingerprint": {
               "global": {
-                "distinct-count": 2,
+                "distinct-count": 1,
                 "nil%": 0
               },
               "type": {
                 "type/Number": {
-                  "skewness": -1.7320508075688772,
+                  "skewness": null,
                   "min": 0,
                   "q1": 0,
-                  "q3": 1,
+                  "q3": 0,
                   "excess-kurtosis": null,
-                  "zero-fraction": 0.3333333333333333,
-                  "mode-fraction": 0.6666666666666666,
+                  "zero-fraction": 1,
+                  "mode-fraction": 1,
                   "top-3-fraction": 1,
-                  "max": 1,
-                  "sd": 0.5773502691896257,
-                  "avg": 0.6666666666666666
+                  "max": 0,
+                  "sd": 0,
+                  "avg": 0
                 }
               }
             },
@@ -551,22 +551,22 @@
             "display_name": "INACTIVE_DDC_COUNT",
             "fingerprint": {
               "global": {
-                "distinct-count": 2,
+                "distinct-count": 3,
                 "nil%": 0
               },
               "type": {
                 "type/Number": {
-                  "skewness": 1.7320508075688772,
+                  "skewness": 0,
                   "min": 1,
                   "q1": 1,
-                  "q3": 2,
+                  "q3": 3,
                   "excess-kurtosis": null,
                   "zero-fraction": 0,
-                  "mode-fraction": 0.6666666666666666,
+                  "mode-fraction": 0.3333333333333333,
                   "top-3-fraction": 1,
-                  "max": 2,
-                  "sd": 0.5773502691896257,
-                  "avg": 1.3333333333333333
+                  "max": 3,
+                  "sd": 1,
+                  "avg": 2
                 }
               }
             },
@@ -625,16 +625,16 @@
         "collection_id": 17,
         "query_type": "native",
         "download_perms": "full",
-        "name": "Facility, Store and DDC Status ",
+        "name": "Facility, Store and DDC Status - Cumulative",
         "public_uuid_prefix": null,
         "document_id": null,
-        "last_used_at": "2026-12-16T06:27:53.980312Z",
+        "last_used_at": "2026-12-17T04:55:37.941891Z",
         "type": "question",
         "dimensions": null,
         "query_average_duration": 176,
         "creator_id": 13,
         "moderation_reviews": [],
-        "updated_at": "2026-12-04T11:25:04.893382Z",
+        "updated_at": "2026-12-17T04:36:26.985631Z",
         "made_public_by_id": null,
         "embedding_params": null,
         "cache_ttl": null,
@@ -807,10 +807,10 @@
       "action_id": null,
       "collection_authority_level": null,
       "card": {
-        "cache_invalidated_at": "2026-12-04T11:19:07.182473Z",
+        "cache_invalidated_at": "2026-12-17T05:00:35.712142Z",
         "description": null,
         "archived": false,
-        "view_count": 65,
+        "view_count": 75,
         "collection_position": null,
         "source_card_id": null,
         "table_id": null,
@@ -836,19 +836,19 @@
             "display_name": "STORE_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0.5
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0.5,
+                  "average-length": 4,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -875,19 +875,19 @@
             "display_name": "STORE_NAME",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0.5
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0.5,
+                  "average-length": 5,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -914,19 +914,19 @@
             "display_name": "STORE_TYPE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0.5
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0.5,
+                  "average-length": 13.5,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -953,19 +953,19 @@
             "display_name": "DDC_NAME",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 14,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -992,19 +992,19 @@
             "display_name": "USER_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 5,
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -1031,19 +1031,19 @@
             "display_name": "USER_NAME",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 7,
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -1070,19 +1070,19 @@
             "display_name": "USER_ACTIVE_STATUS",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 6,
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -1109,15 +1109,15 @@
             "display_name": "LATEST_LOGIN_DATE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/DateTime": {
-                  "earliest": null,
-                  "latest": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "earliest": "2026-12-15T05:36:40.731461Z",
+                  "latest": "2026-12-15T05:36:40.731461Z",
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -1144,15 +1144,15 @@
             "display_name": "DISPENSE_DATE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/DateTime": {
-                  "earliest": null,
-                  "latest": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "earliest": "2026-12-04",
+                  "latest": "2026-12-04",
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -1179,22 +1179,22 @@
             "display_name": "NUMBER_OF_DISPENSES",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
                   "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "min": 1,
+                  "q1": 1,
+                  "q3": 2,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1,
+                  "max": 2,
+                  "sd": 0.7071067811865476,
+                  "avg": 1.5
                 }
               }
             },
@@ -1211,24 +1211,24 @@
         "collection_id": 17,
         "query_type": "native",
         "download_perms": "full",
-        "name": "Active DDCs - Dispensing by User ",
+        "name": "Active DDCs - Dispensing by User  - Daily ",
         "public_uuid_prefix": null,
         "document_id": null,
-        "last_used_at": "2026-12-16T06:27:53.980312Z",
+        "last_used_at": "2026-12-17T05:00:38.156869Z",
         "type": "question",
         "dimensions": null,
-        "query_average_duration": 114,
+        "query_average_duration": null,
         "creator_id": 13,
         "moderation_reviews": [],
-        "updated_at": "2026-12-04T11:19:07.17123Z",
+        "updated_at": "2026-12-17T05:00:35.693756Z",
         "made_public_by_id": null,
         "embedding_params": null,
         "cache_ttl": null,
         "dataset_query": {
           "stages": [
             {
+              "native": "-- KPI 2: Active DDCs\nWITH\n  -- PARAMETERS -- all optional, each with a default:\n  --   dispense_date blank -> today in Asia/Kolkata\n  --   store_id      blank -> every facility with a live institute mapping;\n  --                 a MAIN store id -> that facility alone\n  --   row_offset    blank -> 0  (page size is fixed at 1000, not a parameter)\n  -- The [[ ]] brackets are what make a parameter optional. Nothing below may name a\n  -- variable outside one of these blocks -- comments included -- or Metabase marks it\n  -- required again and the default never applies.\n  params AS (\n    SELECT\n      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS dispense_date\n    FROM\n      (\n        SELECT\n          NULL::DATE AS d\n        [[UNION ALL SELECT {{dispense_date}}::DATE]]\n      ) supplied\n  ),\n  -- The reporting day as a half-open timestamp range, so the date comparisons below\n  -- are ranges over a column instead of a function wrapped around one.\n  win AS (\n    SELECT\n      p.dispense_date AS report_date,\n      (p.dispense_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t0,\n      (p.dispense_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t1\n    FROM\n      params p\n  ),\n  -- Paging. The page size is fixed at 1000 here and is deliberately NOT a\n  -- parameter, so a caller cannot widen it; only the offset is exposed. OFFSET\n  -- without a stable sort repeats and skips rows between pages, so every ORDER BY\n  -- below ends on a unique tiebreaker.\n  page AS (\n    SELECT\n      1000::BIGINT AS lim,\n      COALESCE(MAX(off), 0)::BIGINT AS off\n    FROM\n      (\n        SELECT\n          NULL::BIGINT AS off\n        [[UNION ALL SELECT {{row_offset}}::BIGINT]]\n      ) supplied\n  ),\n  -- Facility scope, resolved ONCE and before any scan -- this is the whole point of\n  -- the rewrite. Two rules, in order:\n  --   1. a store id names ONE facility, and only through its MAIN (is_default)\n  --      store; a sub-store id matches no facility and the card comes back empty.\n  --   2. no store id -> every facility that has a live DVDMS institute mapping.\n  --      The join to the institute is INNER, so an unmapped facility is never in\n  --      scope and no card can return its data by default.\n  scope AS (\n    SELECT\n      f.id AS facility_id,\n      i.id AS institute_id\n    FROM\n      facility_facility f\n      JOIN care_dvdms_dvdmsinstitute i ON i.facility_id = f.id\n      AND i.deleted = FALSE\n    WHERE\n      f.deleted = FALSE\n      AND f.is_active = TRUE\n      AND f.is_public = TRUE\n      [[AND i.id IN (\n        SELECT\n          s.institute_id\n        FROM\n          care_dvdms_dvdmsstore s\n        WHERE\n          s.deleted = FALSE\n          AND s.is_default = TRUE\n          AND s.eaushadhi_store_id = {{store_id}}\n      )]]\n  ),\n  -- Every location of every facility in scope. emr_facilitylocation.facility_id and\n  -- emr_medicationdispense.location_id are both indexed, so this CTE is what lets the\n  -- scans below use an index instead of reading the whole table.\n  scope_loc AS (\n    SELECT\n      l.id,\n      l.facility_id,\n      l.name\n    FROM\n      emr_facilitylocation l\n      JOIN scope sc ON sc.facility_id = l.facility_id\n    WHERE\n      l.deleted = FALSE\n  ),\n  -- The reporting day, in IST. day_end is the exclusive upper bound, so every window\n  -- below ends at midnight IST after the selected date and the card is reproducible\n  -- for any past date instead of drifting with NOW().\n  bounds AS (\n    SELECT\n      w.t0 AS day_start,\n      w.t1 AS day_end\n    FROM\n      win w\n  ),\n  dispenses AS (\n    SELECT\n      st.id AS store_pk,\n      st.eaushadhi_store_id,\n      st.eaushadhi_store_name,\n      -- The store mapping DOES persist eAushadhi's store type, under meta.sststrTypeName\n      -- (written by storeMeta() in care_dvdms_fe's DvdmsConfigurePage). NULL only for a\n      -- mapping created without it.\n      st.meta ->> 'sststrTypeName' AS store_type,\n      md.location_id,\n      l.name AS location_name,\n      md.created_by_id,\n      (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS dispense_date\n    FROM\n      emr_medicationdispense md\n      JOIN scope_loc l ON l.id = md.location_id\n      JOIN scope sc ON sc.facility_id = l.facility_id\n      JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id\n      AND inst.deleted = FALSE\n      -- STORE_ID and STORE_TYPE come from the store mapped to the DISPENSING\n      -- LOCATION, not from the institute's default store. care_dvdms_dvdmsstore is\n      -- UNIQUE on (institute, location) WHERE deleted = FALSE, so this matches at\n      -- most one row -- no LATERAL + LIMIT 1 is needed to hold the fan-out at one.\n      -- LEFT, not INNER, on purpose: a DDC that dispensed but has no store mapping\n      -- must still appear. An INNER join would silently drop its dispensing activity,\n      -- which is the very thing this card counts. Those rows carry a NULL STORE_ID.\n      LEFT JOIN care_dvdms_dvdmsstore st\n        ON st.location_id = md.location_id\n        AND st.institute_id = inst.id\n        AND st.deleted = FALSE\n    WHERE\n      md.deleted = FALSE\n      AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n      -- Half-open range on the dispense timestamp. Same rows as the old\n      -- (... AT TIME ZONE ...)::DATE = day test, without wrapping the columns.\n      AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n      AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) < (SELECT t1 FROM win)\n  ),\n  active_users AS (\n    -- Same rule as KPI 1: any EMR write in the last 7 days\n    SELECT created_by_id FROM emr_encounter, bounds b\n    WHERE deleted = FALSE AND created_date >= b.day_end - INTERVAL '7 days' AND created_date < b.day_end\n    UNION\n    SELECT created_by_id FROM emr_medicationdispense, bounds b\n    WHERE deleted = FALSE AND created_date >= b.day_end - INTERVAL '7 days' AND created_date < b.day_end\n    UNION\n    SELECT created_by_id FROM emr_deliveryorder, bounds b\n    WHERE deleted = FALSE AND created_date >= b.day_end - INTERVAL '7 days' AND created_date < b.day_end\n    UNION\n    SELECT created_by_id FROM emr_requestorder, bounds b\n    WHERE deleted = FALSE AND created_date >= b.day_end - INTERVAL '7 days' AND created_date < b.day_end\n  )\nSELECT\n  d.eaushadhi_store_id AS \"STORE_ID\",\n  d.eaushadhi_store_name AS \"STORE_NAME\",\n  d.store_type AS \"STORE_TYPE\",\n  d.location_name AS \"DDC_NAME\",\n  u.username AS \"USER_ID\",\n  -- Falls back to the username for accounts with no first/last name\n  COALESCE(NULLIF(TRIM(CONCAT_WS(' ', u.first_name, u.last_name)), ''), u.username) AS \"USER_NAME\",\n  CASE\n    WHEN au.created_by_id IS NULL THEN 'Inactive'\n    ELSE 'Active'\n  END AS \"USER_ACTIVE_STATUS\",\n  u.last_login AS \"LATEST_LOGIN_DATE\",\n  d.dispense_date AS \"DISPENSE_DATE\",\n  COUNT(*) AS \"NUMBER_OF_DISPENSES\"\nFROM\n  dispenses d\n  JOIN users_user u ON u.id = d.created_by_id\n  LEFT JOIN active_users au ON au.created_by_id = u.id\nGROUP BY\n  d.store_pk,\n  d.eaushadhi_store_id,\n  d.eaushadhi_store_name,\n  d.store_type,\n  d.location_id,\n  d.location_name,\n  u.id,\n  au.created_by_id,\n  d.dispense_date\nORDER BY\n  \"STORE_NAME\",\n  \"DDC_NAME\",\n  \"DISPENSE_DATE\" DESC,\n  \"USER_NAME\",\n  -- location_id, not just DDC_NAME: a CARE location name is only unique within a\n  -- facility, so the name alone does not totally order the rows and OFFSET paging\n  -- could repeat or skip one.\n  d.location_id,\n  u.id\nLIMIT\n  (SELECT lim FROM page)\nOFFSET\n  (SELECT off FROM page);\n",
               "lib/type": "mbql.stage/native",
-              "native": "-- KPI 2: Active DDCs\nWITH\n  -- PARAMETERS -- all optional, each with a default:\n  --   dispense_date blank -> today in Asia/Kolkata\n  --   store_id      blank -> every facility with a live institute mapping;\n  --                 a MAIN store id -> that facility alone\n  --   row_offset    blank -> 0  (page size is fixed at 1000, not a parameter)\n  -- The [[ ]] brackets are what make a parameter optional. Nothing below may name a\n  -- variable outside one of these blocks -- comments included -- or Metabase marks it\n  -- required again and the default never applies.\n  params AS (\n    SELECT\n      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS dispense_date\n    FROM\n      (\n        SELECT\n          NULL::DATE AS d\n        [[UNION ALL SELECT {{dispense_date}}::DATE]]\n      ) supplied\n  ),\n  -- The reporting day as a half-open timestamp range, so the date comparisons below\n  -- are ranges over a column instead of a function wrapped around one.\n  win AS (\n    SELECT\n      p.dispense_date AS report_date,\n      (p.dispense_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t0,\n      (p.dispense_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t1\n    FROM\n      params p\n  ),\n  -- Paging. The page size is fixed at 1000 here and is deliberately NOT a\n  -- parameter, so a caller cannot widen it; only the offset is exposed. OFFSET\n  -- without a stable sort repeats and skips rows between pages, so every ORDER BY\n  -- below ends on a unique tiebreaker.\n  page AS (\n    SELECT\n      1000::BIGINT AS lim,\n      COALESCE(MAX(off), 0)::BIGINT AS off\n    FROM\n      (\n        SELECT\n          NULL::BIGINT AS off\n        [[UNION ALL SELECT {{row_offset}}::BIGINT]]\n      ) supplied\n  ),\n  -- Facility scope, resolved ONCE and before any scan -- this is the whole point of\n  -- the rewrite. Two rules, in order:\n  --   1. a store id names ONE facility, and only through its MAIN (is_default)\n  --      store; a sub-store id matches no facility and the card comes back empty.\n  --   2. no store id -> every facility that has a live DVDMS institute mapping.\n  --      The join to the institute is INNER, so an unmapped facility is never in\n  --      scope and no card can return its data by default.\n  scope AS (\n    SELECT\n      f.id AS facility_id,\n      i.id AS institute_id\n    FROM\n      facility_facility f\n      JOIN care_dvdms_dvdmsinstitute i ON i.facility_id = f.id\n      AND i.deleted = FALSE\n    WHERE\n      f.deleted = FALSE\n      AND f.is_active = TRUE\n      AND f.is_public = TRUE\n      [[AND i.id IN (\n        SELECT\n          s.institute_id\n        FROM\n          care_dvdms_dvdmsstore s\n        WHERE\n          s.deleted = FALSE\n          AND s.is_default = TRUE\n          AND s.eaushadhi_store_id = {{store_id}}\n      )]]\n  ),\n  -- Every location of every facility in scope. emr_facilitylocation.facility_id and\n  -- emr_medicationdispense.location_id are both indexed, so this CTE is what lets the\n  -- scans below use an index instead of reading the whole table.\n  scope_loc AS (\n    SELECT\n      l.id,\n      l.facility_id,\n      l.name\n    FROM\n      emr_facilitylocation l\n      JOIN scope sc ON sc.facility_id = l.facility_id\n    WHERE\n      l.deleted = FALSE\n  ),\n  -- The reporting day, in IST. day_end is the exclusive upper bound, so every window\n  -- below ends at midnight IST after the selected date and the card is reproducible\n  -- for any past date instead of drifting with NOW().\n  bounds AS (\n    SELECT\n      w.t0 AS day_start,\n      w.t1 AS day_end\n    FROM\n      win w\n  ),\n  dispenses AS (\n    SELECT\n      st.id AS store_pk,\n      st.eaushadhi_store_id,\n      st.eaushadhi_store_name,\n      -- eAushadhi's store type (sststrTypeName) is only read from the lookup API to\n      -- group the store picker; the store mapping never persists it, so STORE_TYPE\n      -- stays NULL until that mapping writes the type into meta.\n      st.meta ->> 'sststrTypeName' AS store_type,\n      md.location_id,\n      l.name AS location_name,\n      md.created_by_id,\n      (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS dispense_date\n    FROM\n      emr_medicationdispense md\n      JOIN scope_loc l ON l.id = md.location_id\n      JOIN scope sc ON sc.facility_id = l.facility_id\n      JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id\n      AND inst.deleted = FALSE\n      -- Dispenses happen at DDC counters, not at the store's own location, so\n      -- each dispense is attributed to the institute's store (default first, as in KPI 1)\n      JOIN LATERAL (\n        SELECT\n          s2.id,\n          s2.eaushadhi_store_id,\n          s2.eaushadhi_store_name,\n          s2.meta\n        FROM\n          care_dvdms_dvdmsstore s2\n        WHERE\n          s2.institute_id = inst.id\n          AND s2.deleted = FALSE\n        ORDER BY\n          s2.is_default DESC,\n          s2.id\n        LIMIT\n          1\n      ) st ON TRUE\n    WHERE\n      md.deleted = FALSE\n      AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n      -- Half-open range on the dispense timestamp. Same rows as the old\n      -- (... AT TIME ZONE ...)::DATE = day test, without wrapping the columns.\n      AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n      AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) < (SELECT t1 FROM win)\n  ),\n  active_users AS (\n    -- Same rule as KPI 1: any EMR write in the last 7 days\n    SELECT created_by_id FROM emr_encounter, bounds b\n    WHERE deleted = FALSE AND created_date >= b.day_end - INTERVAL '7 days' AND created_date < b.day_end\n    UNION\n    SELECT created_by_id FROM emr_medicationdispense, bounds b\n    WHERE deleted = FALSE AND created_date >= b.day_end - INTERVAL '7 days' AND created_date < b.day_end\n    UNION\n    SELECT created_by_id FROM emr_deliveryorder, bounds b\n    WHERE deleted = FALSE AND created_date >= b.day_end - INTERVAL '7 days' AND created_date < b.day_end\n    UNION\n    SELECT created_by_id FROM emr_requestorder, bounds b\n    WHERE deleted = FALSE AND created_date >= b.day_end - INTERVAL '7 days' AND created_date < b.day_end\n  )\nSELECT\n  d.eaushadhi_store_id AS \"STORE_ID\",\n  d.eaushadhi_store_name AS \"STORE_NAME\",\n  d.store_type AS \"STORE_TYPE\",\n  d.location_name AS \"DDC_NAME\",\n  u.username AS \"USER_ID\",\n  -- Falls back to the username for accounts with no first/last name\n  COALESCE(NULLIF(TRIM(CONCAT_WS(' ', u.first_name, u.last_name)), ''), u.username) AS \"USER_NAME\",\n  CASE\n    WHEN au.created_by_id IS NULL THEN 'Inactive'\n    ELSE 'Active'\n  END AS \"USER_ACTIVE_STATUS\",\n  u.last_login AS \"LATEST_LOGIN_DATE\",\n  d.dispense_date AS \"DISPENSE_DATE\",\n  COUNT(*) AS \"NUMBER_OF_DISPENSES\"\nFROM\n  dispenses d\n  JOIN users_user u ON u.id = d.created_by_id\n  LEFT JOIN active_users au ON au.created_by_id = u.id\nGROUP BY\n  d.store_pk,\n  d.eaushadhi_store_id,\n  d.eaushadhi_store_name,\n  d.store_type,\n  d.location_id,\n  d.location_name,\n  u.id,\n  au.created_by_id,\n  d.dispense_date\nORDER BY\n  \"STORE_NAME\",\n  \"DDC_NAME\",\n  \"DISPENSE_DATE\" DESC,\n  \"USER_NAME\",\n  u.id\nLIMIT\n  (SELECT lim FROM page)\nOFFSET\n  (SELECT off FROM page);\n",
               "template-tags": [
                 {
                   "type": "text",
@@ -1371,10 +1371,10 @@
       "action_id": null,
       "collection_authority_level": null,
       "card": {
-        "cache_invalidated_at": "2026-12-04T11:19:00.821969Z",
+        "cache_invalidated_at": "2026-12-17T05:01:24.420425Z",
         "description": null,
         "archived": false,
-        "view_count": 62,
+        "view_count": 71,
         "collection_position": null,
         "source_card_id": null,
         "table_id": null,
@@ -1856,24 +1856,24 @@
         "collection_id": 17,
         "query_type": "native",
         "download_perms": "full",
-        "name": "Active DDC Issues - Prescription-wise  ",
+        "name": "Active DDC Issues - Prescription-wise   - Daily",
         "public_uuid_prefix": null,
         "document_id": null,
-        "last_used_at": "2026-12-16T06:27:53.980312Z",
+        "last_used_at": "2026-12-17T05:01:26.600552Z",
         "type": "question",
         "dimensions": null,
-        "query_average_duration": 170,
+        "query_average_duration": null,
         "creator_id": 13,
         "moderation_reviews": [],
-        "updated_at": "2026-12-04T11:19:00.805003Z",
+        "updated_at": "2026-12-17T05:01:24.409603Z",
         "made_public_by_id": null,
         "embedding_params": null,
         "cache_ttl": null,
         "dataset_query": {
           "stages": [
             {
+              "native": "\n\n-- KPI 3: Active DDC Issues (Patient Level)\nWITH\n  -- PARAMETERS -- all optional, each with a default:\n  --   dispense_date blank -> today in Asia/Kolkata\n  --   store_id      blank -> every facility with a live institute mapping;\n  --                 a MAIN store id -> that facility alone\n  --   row_offset    blank -> 0  (page size is fixed at 1000, not a parameter)\n  -- The [[ ]] brackets are what make a parameter optional. Nothing below may name a\n  -- variable outside one of these blocks -- comments included -- or Metabase marks it\n  -- required again and the default never applies.\n  params AS (\n    SELECT\n      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS dispense_date\n    FROM\n      (\n        SELECT\n          NULL::DATE AS d\n        [[UNION ALL SELECT {{dispense_date}}::DATE]]\n      ) supplied\n  ),\n  -- The reporting day as a half-open timestamp range, so the date comparisons below\n  -- are ranges over a column instead of a function wrapped around one.\n  win AS (\n    SELECT\n      p.dispense_date AS report_date,\n      (p.dispense_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t0,\n      (p.dispense_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t1\n    FROM\n      params p\n  ),\n  -- Paging. The page size is fixed at 1000 here and is deliberately NOT a\n  -- parameter, so a caller cannot widen it; only the offset is exposed. OFFSET\n  -- without a stable sort repeats and skips rows between pages, so every ORDER BY\n  -- below ends on a unique tiebreaker.\n  page AS (\n    SELECT\n      1000::BIGINT AS lim,\n      COALESCE(MAX(off), 0)::BIGINT AS off\n    FROM\n      (\n        SELECT\n          NULL::BIGINT AS off\n        [[UNION ALL SELECT {{row_offset}}::BIGINT]]\n      ) supplied\n  ),\n  -- Facility scope, resolved ONCE and before any scan -- this is the whole point of\n  -- the rewrite. Two rules, in order:\n  --   1. a store id names ONE facility, and only through its MAIN (is_default)\n  --      store; a sub-store id matches no facility and the card comes back empty.\n  --   2. no store id -> every facility that has a live DVDMS institute mapping.\n  --      The join to the institute is INNER, so an unmapped facility is never in\n  --      scope and no card can return its data by default.\n  scope AS (\n    SELECT\n      f.id AS facility_id,\n      i.id AS institute_id\n    FROM\n      facility_facility f\n      JOIN care_dvdms_dvdmsinstitute i ON i.facility_id = f.id\n      AND i.deleted = FALSE\n    WHERE\n      f.deleted = FALSE\n      AND f.is_active = TRUE\n      AND f.is_public = TRUE\n      [[AND i.id IN (\n        SELECT\n          s.institute_id\n        FROM\n          care_dvdms_dvdmsstore s\n        WHERE\n          s.deleted = FALSE\n          AND s.is_default = TRUE\n          AND s.eaushadhi_store_id = {{store_id}}\n      )]]\n  ),\n  -- Every location of every facility in scope. emr_facilitylocation.facility_id and\n  -- emr_medicationdispense.location_id are both indexed, so this CTE is what lets the\n  -- scans below use an index instead of reading the whole table.\n  scope_loc AS (\n    SELECT\n      l.id,\n      l.facility_id,\n      l.name\n    FROM\n      emr_facilitylocation l\n      JOIN scope sc ON sc.facility_id = l.facility_id\n    WHERE\n      l.deleted = FALSE\n  )\nSELECT\n  st.eaushadhi_store_id AS \"STORE_ID\",\n  st.eaushadhi_store_name AS \"STORE_NAME\",\n  -- The store mapping DOES persist eAushadhi's store type, under meta.sststrTypeName\n  -- (written by storeMeta() in care_dvdms_fe's DvdmsConfigurePage). There is no\n  -- 'store_type' key in meta -- reading one is why this column came back empty.\n  st.meta ->> 'sststrTypeName' AS \"STORE_TYPE\",\n  -- The DDC counter the dispense happened at, as in KPI 2\n  l.name AS \"DDC_NAME\",\n  mrp.meta ->> 'eaushadhi_prescription_id' AS \"PRESCRIPTION_ID\",\n  (MIN(COALESCE(mr.authored_on, mrp.created_date)) AT TIME ZONE 'Asia/Kolkata')::DATE AS \"PRESCRIPTION_DATE\",\n  (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS \"DISPENSE_DATE\",\n  uhid.value AS \"PATIENT_UHID\",\n  ab.abha_number AS \"ABHA_ID\",\n  p.gender AS \"PATIENT_GENDER\",\n  -- Completed years AT THE TIME OF THE DISPENSE, not today, so a report run for a past\n  -- date stays stable. Mirrors Patient.age in care/emr/models/patient.py: start at\n  -- date_of_birth, else 1 Jan of year_of_birth; stop at date of death if there is one\n  -- (LEAST ignores NULLs, so a living patient just uses the dispense date). NULL when\n  -- neither date_of_birth nor year_of_birth is recorded.\n  EXTRACT(\n    YEAR\n    FROM\n      AGE(\n        LEAST(\n          (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE,\n          (p.deceased_datetime AT TIME ZONE 'Asia/Kolkata')::DATE\n        ),\n        COALESCE(p.date_of_birth, MAKE_DATE(p.year_of_birth, 1, 1))\n      )\n  )::INT AS \"PATIENT_AGE\",\n  -- Dispense lines; the same drug dispensed twice counts as two items\n  COUNT(*) AS \"NUMBER_OF_ITEMS\"\nFROM\n  emr_medicationdispense md\n  JOIN scope_loc l_s ON l_s.id = md.location_id\n  JOIN emr_facilitylocation l ON l.id = l_s.id\n  JOIN facility_facility f ON f.id = l_s.facility_id\n  JOIN scope sc ON sc.facility_id = f.id\n  JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id\n  AND inst.deleted = FALSE\n  -- STORE_ID, STORE_NAME and STORE_TYPE come from the store mapped to the DISPENSING\n  -- LOCATION, not from the institute's default store -- same rule as KPI 2.\n  -- care_dvdms_dvdmsstore is UNIQUE on (institute, location) WHERE deleted = FALSE,\n  -- so this matches at most one row; no LATERAL + LIMIT 1 is needed to hold the\n  -- fan-out at one.\n  -- LEFT, not INNER, on purpose: a DDC that dispensed but has no store mapping must\n  -- still appear. An INNER join would silently drop its rows, understating exactly\n  -- what this card reports. Those rows carry a NULL STORE_ID.\n  LEFT JOIN care_dvdms_dvdmsstore st\n    ON st.location_id = md.location_id\n    AND st.institute_id = inst.id\n    AND st.deleted = FALSE\n  -- Kept so the dispenses counted here are the same rows KPI 4 lists\n  JOIN emr_inventoryitem ii ON ii.id = md.item_id\n  AND ii.deleted = FALSE\n  JOIN emr_product pr ON pr.id = ii.product_id\n  AND pr.deleted = FALSE\n  JOIN emr_patient p ON p.id = md.patient_id\n  AND p.deleted = FALSE\n  LEFT JOIN emr_medicationrequest mr ON mr.id = md.authorizing_request_id\n  AND mr.deleted = FALSE\n  LEFT JOIN emr_medicationrequestprescription mrp ON mrp.id = mr.prescription_id\n  AND mrp.deleted = FALSE\n  LEFT JOIN abdm_abhanumber ab ON ab.patient_id = p.id\n  AND ab.deleted = FALSE\n  -- UHID: identifier whose config display is \"UHID\", as get_patient_uhid in care_radiology.\n  -- Read from PatientIdentifier, which backs both Patient.instance_identifiers and\n  -- Patient.facility_identifiers, so a UHID configured for the facility is found too\n  LEFT JOIN LATERAL (\n    SELECT\n      pi.value\n    FROM\n      emr_patientidentifier pi\n      JOIN emr_patientidentifierconfig c ON c.id = pi.config_id\n    WHERE\n      pi.patient_id = p.id\n      AND pi.deleted = FALSE\n      AND pi.value <> ''\n      AND LOWER(c.config ->> 'display') = 'uhid'\n      AND (\n        c.facility_id IS NULL\n        OR c.facility_id = f.id\n      )\n    ORDER BY\n      c.facility_id NULLS FIRST\n    LIMIT\n      1\n  ) uhid ON TRUE\nWHERE\n  md.deleted = FALSE\n  AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n  -- Half-open range on the dispense timestamp; same rows as the old ::DATE test.\n  AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n  AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) < (SELECT t1 FROM win)\n  -- Optional: the DDC counter, matched by name as in KPI 7\n  [[AND l.name = {{location_name}}]]\n-- One row per prescription per DDC; dispenses with no prescription are grouped per\n-- patient. A prescription filled at two counters therefore yields two rows.\nGROUP BY\n  st.eaushadhi_store_id,\n  st.eaushadhi_store_name,\n  st.meta,\n  -- l.id is the PK, so l.name comes along by functional dependency\n  l.id,\n  mrp.id,\n  p.id,\n  uhid.value,\n  ab.abha_number,\n  (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE\nORDER BY\n  MAX(COALESCE(md.when_handed_over, md.when_prepared, md.created_date)) DESC,\n  mrp.id DESC,\n  p.id,\n  l.id\nLIMIT\n  (SELECT lim FROM page)\nOFFSET\n  (SELECT off FROM page);\n",
               "lib/type": "mbql.stage/native",
-              "native": "\n\n-- KPI 3: Active DDC Issues (Patient Level)\nWITH\n  -- PARAMETERS -- all optional, each with a default:\n  --   dispense_date blank -> today in Asia/Kolkata\n  --   store_id      blank -> every facility with a live institute mapping;\n  --                 a MAIN store id -> that facility alone\n  --   row_offset    blank -> 0  (page size is fixed at 1000, not a parameter)\n  -- The [[ ]] brackets are what make a parameter optional. Nothing below may name a\n  -- variable outside one of these blocks -- comments included -- or Metabase marks it\n  -- required again and the default never applies.\n  params AS (\n    SELECT\n      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS dispense_date\n    FROM\n      (\n        SELECT\n          NULL::DATE AS d\n        [[UNION ALL SELECT {{dispense_date}}::DATE]]\n      ) supplied\n  ),\n  -- The reporting day as a half-open timestamp range, so the date comparisons below\n  -- are ranges over a column instead of a function wrapped around one.\n  win AS (\n    SELECT\n      p.dispense_date AS report_date,\n      (p.dispense_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t0,\n      (p.dispense_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t1\n    FROM\n      params p\n  ),\n  -- Paging. The page size is fixed at 1000 here and is deliberately NOT a\n  -- parameter, so a caller cannot widen it; only the offset is exposed. OFFSET\n  -- without a stable sort repeats and skips rows between pages, so every ORDER BY\n  -- below ends on a unique tiebreaker.\n  page AS (\n    SELECT\n      1000::BIGINT AS lim,\n      COALESCE(MAX(off), 0)::BIGINT AS off\n    FROM\n      (\n        SELECT\n          NULL::BIGINT AS off\n        [[UNION ALL SELECT {{row_offset}}::BIGINT]]\n      ) supplied\n  ),\n  -- Facility scope, resolved ONCE and before any scan -- this is the whole point of\n  -- the rewrite. Two rules, in order:\n  --   1. a store id names ONE facility, and only through its MAIN (is_default)\n  --      store; a sub-store id matches no facility and the card comes back empty.\n  --   2. no store id -> every facility that has a live DVDMS institute mapping.\n  --      The join to the institute is INNER, so an unmapped facility is never in\n  --      scope and no card can return its data by default.\n  scope AS (\n    SELECT\n      f.id AS facility_id,\n      i.id AS institute_id\n    FROM\n      facility_facility f\n      JOIN care_dvdms_dvdmsinstitute i ON i.facility_id = f.id\n      AND i.deleted = FALSE\n    WHERE\n      f.deleted = FALSE\n      AND f.is_active = TRUE\n      AND f.is_public = TRUE\n      [[AND i.id IN (\n        SELECT\n          s.institute_id\n        FROM\n          care_dvdms_dvdmsstore s\n        WHERE\n          s.deleted = FALSE\n          AND s.is_default = TRUE\n          AND s.eaushadhi_store_id = {{store_id}}\n      )]]\n  ),\n  -- Every location of every facility in scope. emr_facilitylocation.facility_id and\n  -- emr_medicationdispense.location_id are both indexed, so this CTE is what lets the\n  -- scans below use an index instead of reading the whole table.\n  scope_loc AS (\n    SELECT\n      l.id,\n      l.facility_id,\n      l.name\n    FROM\n      emr_facilitylocation l\n      JOIN scope sc ON sc.facility_id = l.facility_id\n    WHERE\n      l.deleted = FALSE\n  )\nSELECT\n  st.eaushadhi_store_id AS \"STORE_ID\",\n  st.eaushadhi_store_name AS \"STORE_NAME\",\n  -- eAushadhi's store type (sststrTypeName) is only read from the lookup API to group\n  -- the store picker; the store mapping never persists it, so STORE_TYPE stays NULL\n  -- until that mapping writes the type into meta.\n  st.meta ->> 'store_type' AS \"STORE_TYPE\",\n  -- The DDC counter the dispense happened at, as in KPI 2\n  l.name AS \"DDC_NAME\",\n  mrp.meta ->> 'eaushadhi_prescription_id' AS \"PRESCRIPTION_ID\",\n  (MIN(COALESCE(mr.authored_on, mrp.created_date)) AT TIME ZONE 'Asia/Kolkata')::DATE AS \"PRESCRIPTION_DATE\",\n  (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS \"DISPENSE_DATE\",\n  uhid.value AS \"PATIENT_UHID\",\n  ab.abha_number AS \"ABHA_ID\",\n  p.gender AS \"PATIENT_GENDER\",\n  -- Completed years AT THE TIME OF THE DISPENSE, not today, so a report run for a past\n  -- date stays stable. Mirrors Patient.age in care/emr/models/patient.py: start at\n  -- date_of_birth, else 1 Jan of year_of_birth; stop at date of death if there is one\n  -- (LEAST ignores NULLs, so a living patient just uses the dispense date). NULL when\n  -- neither date_of_birth nor year_of_birth is recorded.\n  EXTRACT(\n    YEAR\n    FROM\n      AGE(\n        LEAST(\n          (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE,\n          (p.deceased_datetime AT TIME ZONE 'Asia/Kolkata')::DATE\n        ),\n        COALESCE(p.date_of_birth, MAKE_DATE(p.year_of_birth, 1, 1))\n      )\n  )::INT AS \"PATIENT_AGE\",\n  -- Dispense lines; the same drug dispensed twice counts as two items\n  COUNT(*) AS \"NUMBER_OF_ITEMS\"\nFROM\n  emr_medicationdispense md\n  JOIN scope_loc l_s ON l_s.id = md.location_id\n  JOIN emr_facilitylocation l ON l.id = l_s.id\n  JOIN facility_facility f ON f.id = l_s.facility_id\n  JOIN scope sc ON sc.facility_id = f.id\n  JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id\n  AND inst.deleted = FALSE\n  -- Dispenses happen at DDC counters, so each one is attributed to the\n  -- institute's store (default first), as in KPI 2\n  JOIN LATERAL (\n    SELECT\n      s2.eaushadhi_store_id,\n      s2.eaushadhi_store_name,\n      s2.meta\n    FROM\n      care_dvdms_dvdmsstore s2\n    WHERE\n      s2.institute_id = inst.id\n      AND s2.deleted = FALSE\n    ORDER BY\n      s2.is_default DESC,\n      s2.id\n    LIMIT\n      1\n  ) st ON TRUE\n  -- Kept so the dispenses counted here are the same rows KPI 4 lists\n  JOIN emr_inventoryitem ii ON ii.id = md.item_id\n  AND ii.deleted = FALSE\n  JOIN emr_product pr ON pr.id = ii.product_id\n  AND pr.deleted = FALSE\n  JOIN emr_patient p ON p.id = md.patient_id\n  AND p.deleted = FALSE\n  LEFT JOIN emr_medicationrequest mr ON mr.id = md.authorizing_request_id\n  AND mr.deleted = FALSE\n  LEFT JOIN emr_medicationrequestprescription mrp ON mrp.id = mr.prescription_id\n  AND mrp.deleted = FALSE\n  LEFT JOIN abdm_abhanumber ab ON ab.patient_id = p.id\n  AND ab.deleted = FALSE\n  -- UHID: identifier whose config display is \"UHID\", as get_patient_uhid in care_radiology.\n  -- Read from PatientIdentifier, which backs both Patient.instance_identifiers and\n  -- Patient.facility_identifiers, so a UHID configured for the facility is found too\n  LEFT JOIN LATERAL (\n    SELECT\n      pi.value\n    FROM\n      emr_patientidentifier pi\n      JOIN emr_patientidentifierconfig c ON c.id = pi.config_id\n    WHERE\n      pi.patient_id = p.id\n      AND pi.deleted = FALSE\n      AND pi.value <> ''\n      AND LOWER(c.config ->> 'display') = 'uhid'\n      AND (\n        c.facility_id IS NULL\n        OR c.facility_id = f.id\n      )\n    ORDER BY\n      c.facility_id NULLS FIRST\n    LIMIT\n      1\n  ) uhid ON TRUE\nWHERE\n  md.deleted = FALSE\n  AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n  -- Half-open range on the dispense timestamp; same rows as the old ::DATE test.\n  AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n  AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) < (SELECT t1 FROM win)\n  -- Optional: the DDC counter, matched by name as in KPI 7\n  [[AND l.name = {{location_name}}]]\n-- One row per prescription per DDC; dispenses with no prescription are grouped per\n-- patient. A prescription filled at two counters therefore yields two rows.\nGROUP BY\n  st.eaushadhi_store_id,\n  st.eaushadhi_store_name,\n  st.meta,\n  -- l.id is the PK, so l.name comes along by functional dependency\n  l.id,\n  mrp.id,\n  p.id,\n  uhid.value,\n  ab.abha_number,\n  (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE\nORDER BY\n  MAX(COALESCE(md.when_handed_over, md.when_prepared, md.created_date)) DESC,\n  mrp.id DESC,\n  p.id,\n  l.id\nLIMIT\n  (SELECT lim FROM page)\nOFFSET\n  (SELECT off FROM page);\n",
               "template-tags": [
                 {
                   "type": "text",
@@ -2047,10 +2047,10 @@
       "action_id": null,
       "collection_authority_level": null,
       "card": {
-        "cache_invalidated_at": "2026-12-04T11:19:38.037785Z",
+        "cache_invalidated_at": "2026-12-17T05:02:40.86191Z",
         "description": null,
         "archived": false,
-        "view_count": 61,
+        "view_count": 68,
         "collection_position": null,
         "source_card_id": null,
         "table_id": null,
@@ -2076,19 +2076,19 @@
             "display_name": "STORE_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0.3333333333333333
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0.3333333333333333,
+                  "average-length": 5.333333333333333,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2115,19 +2115,19 @@
             "display_name": "STORE_TYPE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0.3333333333333333
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0.3333333333333333,
+                  "average-length": 18,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2154,19 +2154,19 @@
             "display_name": "DDC_NAME",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 16,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2193,19 +2193,19 @@
             "display_name": "PRESCRIPTION_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 15,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2232,15 +2232,15 @@
             "display_name": "DISPENSE_DATE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/DateTime": {
-                  "earliest": null,
-                  "latest": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "earliest": "2026-12-04",
+                  "latest": "2026-12-04",
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2267,19 +2267,19 @@
             "display_name": "PATIENT_UHID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 11,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2306,19 +2306,19 @@
             "display_name": "ABHA_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0.3333333333333333
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0.3333333333333333,
+                  "average-length": 11.333333333333334,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2345,19 +2345,19 @@
             "display_name": "DRUG_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 3,
+                "nil%": 0.3333333333333333
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0.3333333333333333,
+                  "average-length": 5.333333333333333,
+                  "mode-fraction": 0.3333333333333333,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2384,19 +2384,19 @@
             "display_name": "PATIENT_WISE_DRUG_SENT",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 3,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 22.333333333333332,
+                  "mode-fraction": 0.3333333333333333,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2423,19 +2423,19 @@
             "display_name": "DRUG_BRAND_DETAILS",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 3,
+                "nil%": 0.3333333333333333
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0.3333333333333333,
+                  "average-length": 5.333333333333333,
+                  "mode-fraction": 0.3333333333333333,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2462,19 +2462,19 @@
             "display_name": "BATCH_NUMBER",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 11.333333333333334,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2501,15 +2501,15 @@
             "display_name": "EXPIRY_DATE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/DateTime": {
-                  "earliest": null,
-                  "latest": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "earliest": "2029-10-31",
+                  "latest": "2029-10-31",
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -2536,22 +2536,22 @@
             "display_name": "SENT_COUNT",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
                   "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "min": 1,
+                  "q1": 1,
+                  "q3": 1,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1,
+                  "max": 1,
+                  "sd": 0,
+                  "avg": 1
                 }
               }
             },
@@ -2578,22 +2578,22 @@
             "display_name": "STORES_AVAILABLE_STOCK",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 3,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
-                  "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "skewness": 0.16821469493512659,
+                  "min": 11,
+                  "q1": 11,
+                  "q3": 100,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.3333333333333333,
+                  "top-3-fraction": 1,
+                  "max": 100,
+                  "sd": 44.523402086243735,
+                  "avg": 54.666666666666664
                 }
               }
             },
@@ -2620,22 +2620,22 @@
             "display_name": "QUANTITY_REQUESTED",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
-                  "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "skewness": 1.7320508075688774,
+                  "min": 3,
+                  "q1": 3,
+                  "q3": 6,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1,
+                  "max": 6,
+                  "sd": 1.7320508075688772,
+                  "avg": 4
                 }
               }
             },
@@ -2662,22 +2662,22 @@
             "display_name": "QUANTITY_SENT",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
-                  "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "skewness": 1.7320508075688774,
+                  "min": 3,
+                  "q1": 3,
+                  "q3": 6,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.6666666666666666,
+                  "top-3-fraction": 1,
+                  "max": 6,
+                  "sd": 1.7320508075688772,
+                  "avg": 4
                 }
               }
             },
@@ -2704,22 +2704,22 @@
             "display_name": "UPDATED_INVENTORY_QUANTITY",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 3,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
-                  "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "skewness": 0.06974438847817985,
+                  "min": 8,
+                  "q1": 8,
+                  "q3": 94,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.3333333333333333,
+                  "top-3-fraction": 1,
+                  "max": 94,
+                  "sd": 43.003875794320365,
+                  "avg": 50.666666666666664
                 }
               }
             },
@@ -2736,24 +2736,24 @@
         "collection_id": 17,
         "query_type": "native",
         "download_perms": "full",
-        "name": "Active DDC Issue Details (Patient and Drug Level)  ",
+        "name": "Active DDC Issue Details (Patient and Drug Level)  - Daily ",
         "public_uuid_prefix": null,
         "document_id": null,
-        "last_used_at": "2026-12-16T06:27:53.980312Z",
+        "last_used_at": "2026-12-17T05:02:42.084414Z",
         "type": "question",
         "dimensions": null,
-        "query_average_duration": 207,
+        "query_average_duration": null,
         "creator_id": 13,
         "moderation_reviews": [],
-        "updated_at": "2026-12-04T11:19:38.030475Z",
+        "updated_at": "2026-12-17T05:02:40.850696Z",
         "made_public_by_id": null,
         "embedding_params": null,
         "cache_ttl": null,
         "dataset_query": {
           "stages": [
             {
-              "native": "-- KPI 4: Active DDC Issue Details (Patient and Drug Level)\nWITH\n  -- PARAMETERS -- all optional, each with a default:\n  --   dispense_date blank -> today in Asia/Kolkata\n  --   store_id      blank -> every facility with a live institute mapping;\n  --                 a MAIN store id -> that facility alone\n  --   row_offset    blank -> 0  (page size is fixed at 1000, not a parameter)\n  -- The [[ ]] brackets are what make a parameter optional. Nothing below may name a\n  -- variable outside one of these blocks -- comments included -- or Metabase marks it\n  -- required again and the default never applies.\n  params AS (\n    SELECT\n      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS dispense_date\n    FROM\n      (\n        SELECT\n          NULL::DATE AS d\n        [[UNION ALL SELECT {{dispense_date}}::DATE]]\n      ) supplied\n  ),\n  -- The reporting day as a half-open timestamp range, so the date comparisons below\n  -- are ranges over a column instead of a function wrapped around one.\n  win AS (\n    SELECT\n      p.dispense_date AS report_date,\n      (p.dispense_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t0,\n      (p.dispense_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t1\n    FROM\n      params p\n  ),\n  -- Paging. The page size is fixed at 1000 here and is deliberately NOT a\n  -- parameter, so a caller cannot widen it; only the offset is exposed. OFFSET\n  -- without a stable sort repeats and skips rows between pages, so every ORDER BY\n  -- below ends on a unique tiebreaker.\n  page AS (\n    SELECT\n      1000::BIGINT AS lim,\n      COALESCE(MAX(off), 0)::BIGINT AS off\n    FROM\n      (\n        SELECT\n          NULL::BIGINT AS off\n        [[UNION ALL SELECT {{row_offset}}::BIGINT]]\n      ) supplied\n  ),\n  -- Facility scope, resolved ONCE and before any scan -- this is the whole point of\n  -- the rewrite. Two rules, in order:\n  --   1. a store id names ONE facility, and only through its MAIN (is_default)\n  --      store; a sub-store id matches no facility and the card comes back empty.\n  --   2. no store id -> every facility that has a live DVDMS institute mapping.\n  --      The join to the institute is INNER, so an unmapped facility is never in\n  --      scope and no card can return its data by default.\n  scope AS (\n    SELECT\n      f.id AS facility_id,\n      i.id AS institute_id\n    FROM\n      facility_facility f\n      JOIN care_dvdms_dvdmsinstitute i ON i.facility_id = f.id\n      AND i.deleted = FALSE\n    WHERE\n      f.deleted = FALSE\n      AND f.is_active = TRUE\n      AND f.is_public = TRUE\n      [[AND i.id IN (\n        SELECT\n          s.institute_id\n        FROM\n          care_dvdms_dvdmsstore s\n        WHERE\n          s.deleted = FALSE\n          AND s.is_default = TRUE\n          AND s.eaushadhi_store_id = {{store_id}}\n      )]]\n  ),\n  -- Every location of every facility in scope. emr_facilitylocation.facility_id and\n  -- emr_medicationdispense.location_id are both indexed, so this CTE is what lets the\n  -- scans below use an index instead of reading the whole table.\n  scope_loc AS (\n    SELECT\n      l.id,\n      l.facility_id,\n      l.name\n    FROM\n      emr_facilitylocation l\n      JOIN scope sc ON sc.facility_id = l.facility_id\n    WHERE\n      l.deleted = FALSE\n  ),\n  timing_units (code, days) AS (\n    VALUES\n      ('s', 1 / 86400.0),\n      ('min', 1 / 1440.0),\n      ('h', 1 / 24.0),\n      ('d', 1.0),\n      ('wk', 7.0),\n      ('mo', 30.0),\n      ('a', 365.0)\n  ),\n  -- NOTE: the ledger CTEs below deliberately mirror\n  -- care/emr/resources/inventory/inventory_item/sync_inventory_item.py, which is what\n  -- computes emr_inventoryitem.net_content. Do NOT add `deleted = FALSE` filters or\n  -- change the status predicates in isolation: current_stock is anchored on net_content,\n  -- so any rule that differs from sync_inventory_item makes every stock_after wrong.\n  stock_movements AS (\n    -- Deliveries into a location\n    SELECT\n      o.destination_id AS location_id,\n      pr.product_knowledge_id,\n      COALESCE(sd.supplied_item_quantity, 0) AS quantity,\n      sd.created_date AS moved_at,\n      0 AS is_dispense,\n      sd.id AS ref_id\n    FROM\n      emr_supplydelivery sd\n      JOIN emr_deliveryorder o ON o.id = sd.order_id\n      LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n      JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n    WHERE\n      sd.deleted = FALSE\n      AND sd.status = 'completed'\n      AND sd.created_date >= (SELECT t0 FROM win)\n      AND o.destination_id IN (SELECT id FROM scope_loc)\n    UNION ALL\n    -- Deliveries out of a location\n    SELECT\n      o.origin_id,\n      pr.product_knowledge_id,\n      -COALESCE(sd.supplied_item_quantity, 0),\n      sd.created_date,\n      0,\n      sd.id\n    FROM\n      emr_supplydelivery sd\n      JOIN emr_deliveryorder o ON o.id = sd.order_id\n      LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n      JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n    WHERE\n      sd.deleted = FALSE\n      -- sync_inventory_item subtracts outgoing stock at in_progress AND completed,\n      -- so net_content already reflects in-flight transfers out of the origin.\n      AND sd.status IN ('in_progress', 'completed')\n      AND o.origin_id IS NOT NULL\n      AND sd.created_date >= (SELECT t0 FROM win)\n      AND o.origin_id IN (SELECT id FROM scope_loc)\n    UNION ALL\n    -- Dispenses from a location\n    SELECT\n      md.location_id,\n      pr.product_knowledge_id,\n      -md.quantity,\n      COALESCE(md.when_handed_over, md.when_prepared, md.created_date),\n      1,\n      md.id\n    FROM\n      emr_medicationdispense md\n      JOIN emr_inventoryitem ii ON ii.id = md.item_id\n      JOIN emr_product pr ON pr.id = ii.product_id\n    WHERE\n      md.deleted = FALSE\n      AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n      AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n      AND md.location_id IN (SELECT id FROM scope_loc)\n  ),\n  current_stock AS (\n    SELECT\n      ii.location_id,\n      pr.product_knowledge_id,\n      SUM(ii.net_content) AS quantity\n    FROM\n      emr_inventoryitem ii\n      JOIN emr_product pr ON pr.id = ii.product_id\n    WHERE\n      ii.deleted = FALSE\n      AND ii.location_id IN (SELECT id FROM scope_loc)\n    GROUP BY\n      ii.location_id,\n      pr.product_knowledge_id\n  ),\n  stock_ledger AS (\n    -- Opening stock is not always recorded as a delivery, so instead of summing up from\n    -- zero, start at today's stock and undo every movement after the row; on a dispense\n    -- row that gives the stock just after that dispense\n    SELECT\n      m.ref_id AS dispense_id,\n      m.is_dispense,\n      COALESCE(cs.quantity, 0) - COALESCE(\n        SUM(m.quantity) OVER (\n          PARTITION BY\n            m.location_id,\n            m.product_knowledge_id\n          ORDER BY\n            m.moved_at,\n            m.is_dispense,\n            m.ref_id ROWS BETWEEN 1 FOLLOWING AND UNBOUNDED FOLLOWING\n        ),\n        0\n      ) AS stock_after\n    FROM\n      stock_movements m\n      LEFT JOIN current_stock cs ON cs.location_id = m.location_id\n      AND cs.product_knowledge_id = m.product_knowledge_id\n  )\nSELECT\n  st.eaushadhi_store_id AS \"STORE_ID\",\n  -- eAushadhi's store type (sststrTypeName) is only read from the lookup API to group\n  -- the store picker; the store mapping never persists it, so STORE_TYPE stays NULL\n  -- until that mapping writes the type into meta.\n  st.meta ->> 'store_type' AS \"STORE_TYPE\",\n  -- The DDC counter the dispense happened at, as in KPI 2\n  l.name AS \"DDC_NAME\",\n  mrp.meta ->> 'eaushadhi_prescription_id' AS \"PRESCRIPTION_ID\",\n  (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS \"DISPENSE_DATE\",\n  uhid.value AS \"PATIENT_UHID\",\n  ab.abha_number AS \"ABHA_ID\",\n  drug.eaushadhi_drug_id AS \"DRUG_ID\",\n  pk.name AS \"PATIENT_WISE_DRUG_SENT\",\n  NULLIF(drug.brand_id, '') AS \"DRUG_BRAND_DETAILS\",\n  pr.batch ->> 'lot_number' AS \"BATCH_NUMBER\",\n  (pr.expiration_date AT TIME ZONE 'Asia/Kolkata')::DATE AS \"EXPIRY_DATE\",\n  -- Times this drug was sent to this patient, within the filtered rows\n  COUNT(*) OVER (\n    PARTITION BY\n      md.patient_id,\n      pr.product_knowledge_id\n  ) AS \"SENT_COUNT\",\n  sl.stock_after + md.quantity AS \"STORES_AVAILABLE_STOCK\",\n  qp.quantity AS \"QUANTITY_REQUESTED\",\n  md.quantity AS \"QUANTITY_SENT\",\n  sl.stock_after AS \"UPDATED_INVENTORY_QUANTITY\"\nFROM\n  emr_medicationdispense md\n  JOIN scope_loc l_s ON l_s.id = md.location_id\n  JOIN emr_facilitylocation l ON l.id = l_s.id\n  JOIN facility_facility f ON f.id = l_s.facility_id\n  JOIN scope sc ON sc.facility_id = f.id\n  JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id\n  AND inst.deleted = FALSE\n  -- Dispenses happen at DDC counters, so each one is attributed to the\n  -- institute's store (default first), as in KPI 2\n  JOIN LATERAL (\n    SELECT\n      s2.eaushadhi_store_id,\n      s2.eaushadhi_store_name,\n      s2.meta\n    FROM\n      care_dvdms_dvdmsstore s2\n    WHERE\n      s2.institute_id = inst.id\n      AND s2.deleted = FALSE\n    ORDER BY\n      s2.is_default DESC,\n      s2.id\n    LIMIT\n      1\n  ) st ON TRUE\n  JOIN emr_inventoryitem ii ON ii.id = md.item_id\n  AND ii.deleted = FALSE\n  JOIN emr_product pr ON pr.id = ii.product_id\n  AND pr.deleted = FALSE\n  JOIN emr_productknowledge pk ON pk.id = pr.product_knowledge_id\n  AND pk.deleted = FALSE\n  JOIN emr_patient p ON p.id = md.patient_id\n  AND p.deleted = FALSE\n  LEFT JOIN emr_medicationrequest mr ON mr.id = md.authorizing_request_id\n  AND mr.deleted = FALSE\n  LEFT JOIN emr_medicationrequestprescription mrp ON mrp.id = mr.prescription_id\n  AND mrp.deleted = FALSE\n  LEFT JOIN abdm_abhanumber ab ON ab.patient_id = p.id\n  AND ab.deleted = FALSE\n  LEFT JOIN stock_ledger sl ON sl.dispense_id = md.id\n  AND sl.is_dispense = 1\n  -- UHID: identifier whose config display is \"UHID\", as get_patient_uhid in care_radiology.\n  -- Read from PatientIdentifier, which backs both Patient.instance_identifiers and\n  -- Patient.facility_identifiers, so a UHID configured for the facility is found too\n  LEFT JOIN LATERAL (\n    SELECT\n      pi.value\n    FROM\n      emr_patientidentifier pi\n      JOIN emr_patientidentifierconfig c ON c.id = pi.config_id\n    WHERE\n      pi.patient_id = p.id\n      AND pi.deleted = FALSE\n      AND pi.value <> ''\n      AND LOWER(c.config ->> 'display') = 'uhid'\n      AND (\n        c.facility_id IS NULL\n        OR c.facility_id = f.id\n      )\n    ORDER BY\n      c.facility_id NULLS FIRST\n    LIMIT\n      1\n  ) uhid ON TRUE\n  -- Drug: the institute's mapping for the product, most used first (as _find_product_mapping)\n  LEFT JOIN LATERAL (\n    SELECT\n      pm.eaushadhi_drug_id,\n      dr.brand_id\n    FROM\n      care_dvdms_dvdmsproductmapping pm\n      JOIN care_dvdms_dvdmsdrug dr ON dr.id = pm.drug_id\n    WHERE\n      pm.institute_id = inst.id\n      AND pm.product_knowledge_id = pr.product_knowledge_id\n      AND pm.deleted = FALSE\n    ORDER BY\n      pm.usage_count DESC,\n      pm.modified_date DESC\n    LIMIT\n      1\n  ) drug ON TRUE\n  -- Quantity requested: dose x frequency x (duration / period), summed over dosage instructions\n  LEFT JOIN LATERAL (\n    SELECT\n      SUM(\n        (di -> 'dose_and_rate' -> 'dose_quantity' ->> 'value')::NUMERIC\n        * (di -> 'timing' -> 'repeat' ->> 'frequency')::NUMERIC\n        * (di -> 'timing' -> 'repeat' -> 'bounds_duration' ->> 'value')::NUMERIC * bu.days\n        / NULLIF((di -> 'timing' -> 'repeat' ->> 'period')::NUMERIC * pu.days, 0)\n      ) AS quantity\n    FROM\n      jsonb_array_elements(COALESCE(mr.dosage_instruction, '[]'::JSONB)) di\n      -- LEFT, not INNER, for intent only: PRN / as-needed instructions carry no `timing`\n      -- block. Either join yields the same number today (SUM skips the NULL the LEFT join\n      -- produces, just as INNER skipped the dropped row), but LEFT makes it explicit that\n      -- an un-schedulable instruction contributes nothing rather than being filtered away.\n      -- Note the result is NULL, not 0, when every instruction is PRN -- that is correct:\n      -- a PRN prescription has no fixed total quantity.\n      LEFT JOIN timing_units bu ON bu.code = di -> 'timing' -> 'repeat' -> 'bounds_duration' ->> 'unit'\n      LEFT JOIN timing_units pu ON pu.code = di -> 'timing' -> 'repeat' ->> 'period_unit'\n  ) qp ON TRUE\nWHERE\n  md.deleted = FALSE\n  AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n  -- Half-open range on the dispense timestamp; same rows as the old ::DATE test.\n  AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n  AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) < (SELECT t1 FROM win)\n  -- Optional: the DDC counter, matched by name as in KPI 7\n  [[AND l.name = {{location_name}}]]\nORDER BY\n  md.patient_id,\n  pk.name,\n  COALESCE(md.when_handed_over, md.when_prepared, md.created_date) DESC,\n  md.id DESC\nLIMIT\n  (SELECT lim FROM page)\nOFFSET\n  (SELECT off FROM page);\n",
               "lib/type": "mbql.stage/native",
+              "native": "-- KPI 4: Active DDC Issue Details (Patient and Drug Level)\nWITH\n  -- PARAMETERS -- all optional, each with a default:\n  --   dispense_date blank -> today in Asia/Kolkata\n  --   store_id      blank -> every facility with a live institute mapping;\n  --                 a MAIN store id -> that facility alone\n  --   row_offset    blank -> 0  (page size is fixed at 1000, not a parameter)\n  -- The [[ ]] brackets are what make a parameter optional. Nothing below may name a\n  -- variable outside one of these blocks -- comments included -- or Metabase marks it\n  -- required again and the default never applies.\n  params AS (\n    SELECT\n      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS dispense_date\n    FROM\n      (\n        SELECT\n          NULL::DATE AS d\n        [[UNION ALL SELECT {{dispense_date}}::DATE]]\n      ) supplied\n  ),\n  -- The reporting day as a half-open timestamp range, so the date comparisons below\n  -- are ranges over a column instead of a function wrapped around one.\n  win AS (\n    SELECT\n      p.dispense_date AS report_date,\n      (p.dispense_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t0,\n      (p.dispense_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t1\n    FROM\n      params p\n  ),\n  -- Paging. The page size is fixed at 1000 here and is deliberately NOT a\n  -- parameter, so a caller cannot widen it; only the offset is exposed. OFFSET\n  -- without a stable sort repeats and skips rows between pages, so every ORDER BY\n  -- below ends on a unique tiebreaker.\n  page AS (\n    SELECT\n      1000::BIGINT AS lim,\n      COALESCE(MAX(off), 0)::BIGINT AS off\n    FROM\n      (\n        SELECT\n          NULL::BIGINT AS off\n        [[UNION ALL SELECT {{row_offset}}::BIGINT]]\n      ) supplied\n  ),\n  -- Facility scope, resolved ONCE and before any scan -- this is the whole point of\n  -- the rewrite. Two rules, in order:\n  --   1. a store id names ONE facility, and only through its MAIN (is_default)\n  --      store; a sub-store id matches no facility and the card comes back empty.\n  --   2. no store id -> every facility that has a live DVDMS institute mapping.\n  --      The join to the institute is INNER, so an unmapped facility is never in\n  --      scope and no card can return its data by default.\n  scope AS (\n    SELECT\n      f.id AS facility_id,\n      i.id AS institute_id\n    FROM\n      facility_facility f\n      JOIN care_dvdms_dvdmsinstitute i ON i.facility_id = f.id\n      AND i.deleted = FALSE\n    WHERE\n      f.deleted = FALSE\n      AND f.is_active = TRUE\n      AND f.is_public = TRUE\n      [[AND i.id IN (\n        SELECT\n          s.institute_id\n        FROM\n          care_dvdms_dvdmsstore s\n        WHERE\n          s.deleted = FALSE\n          AND s.is_default = TRUE\n          AND s.eaushadhi_store_id = {{store_id}}\n      )]]\n  ),\n  -- Every location of every facility in scope. emr_facilitylocation.facility_id and\n  -- emr_medicationdispense.location_id are both indexed, so this CTE is what lets the\n  -- scans below use an index instead of reading the whole table.\n  scope_loc AS (\n    SELECT\n      l.id,\n      l.facility_id,\n      l.name\n    FROM\n      emr_facilitylocation l\n      JOIN scope sc ON sc.facility_id = l.facility_id\n    WHERE\n      l.deleted = FALSE\n  ),\n  timing_units (code, days) AS (\n    VALUES\n      ('s', 1 / 86400.0),\n      ('min', 1 / 1440.0),\n      ('h', 1 / 24.0),\n      ('d', 1.0),\n      ('wk', 7.0),\n      ('mo', 30.0),\n      ('a', 365.0)\n  ),\n  -- NOTE: the ledger CTEs below deliberately mirror\n  -- care/emr/resources/inventory/inventory_item/sync_inventory_item.py, which is what\n  -- computes emr_inventoryitem.net_content. Do NOT add `deleted = FALSE` filters or\n  -- change the status predicates in isolation: current_stock is anchored on net_content,\n  -- so any rule that differs from sync_inventory_item makes every stock_after wrong.\n  stock_movements AS (\n    -- Deliveries into a location\n    SELECT\n      o.destination_id AS location_id,\n      pr.product_knowledge_id,\n      COALESCE(sd.supplied_item_quantity, 0) AS quantity,\n      sd.created_date AS moved_at,\n      0 AS is_dispense,\n      sd.id AS ref_id\n    FROM\n      emr_supplydelivery sd\n      JOIN emr_deliveryorder o ON o.id = sd.order_id\n      LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n      JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n    WHERE\n      sd.deleted = FALSE\n      AND sd.status = 'completed'\n      AND sd.created_date >= (SELECT t0 FROM win)\n      AND o.destination_id IN (SELECT id FROM scope_loc)\n    UNION ALL\n    -- Deliveries out of a location\n    SELECT\n      o.origin_id,\n      pr.product_knowledge_id,\n      -COALESCE(sd.supplied_item_quantity, 0),\n      sd.created_date,\n      0,\n      sd.id\n    FROM\n      emr_supplydelivery sd\n      JOIN emr_deliveryorder o ON o.id = sd.order_id\n      LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n      JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n    WHERE\n      sd.deleted = FALSE\n      -- sync_inventory_item subtracts outgoing stock at in_progress AND completed,\n      -- so net_content already reflects in-flight transfers out of the origin.\n      AND sd.status IN ('in_progress', 'completed')\n      AND o.origin_id IS NOT NULL\n      AND sd.created_date >= (SELECT t0 FROM win)\n      AND o.origin_id IN (SELECT id FROM scope_loc)\n    UNION ALL\n    -- Dispenses from a location\n    SELECT\n      md.location_id,\n      pr.product_knowledge_id,\n      -md.quantity,\n      COALESCE(md.when_handed_over, md.when_prepared, md.created_date),\n      1,\n      md.id\n    FROM\n      emr_medicationdispense md\n      JOIN emr_inventoryitem ii ON ii.id = md.item_id\n      JOIN emr_product pr ON pr.id = ii.product_id\n    WHERE\n      md.deleted = FALSE\n      AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n      AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n      AND md.location_id IN (SELECT id FROM scope_loc)\n  ),\n  current_stock AS (\n    SELECT\n      ii.location_id,\n      pr.product_knowledge_id,\n      SUM(ii.net_content) AS quantity\n    FROM\n      emr_inventoryitem ii\n      JOIN emr_product pr ON pr.id = ii.product_id\n    WHERE\n      ii.deleted = FALSE\n      AND ii.location_id IN (SELECT id FROM scope_loc)\n    GROUP BY\n      ii.location_id,\n      pr.product_knowledge_id\n  ),\n  stock_ledger AS (\n    -- Opening stock is not always recorded as a delivery, so instead of summing up from\n    -- zero, start at today's stock and undo every movement after the row; on a dispense\n    -- row that gives the stock just after that dispense\n    SELECT\n      m.ref_id AS dispense_id,\n      m.is_dispense,\n      COALESCE(cs.quantity, 0) - COALESCE(\n        SUM(m.quantity) OVER (\n          PARTITION BY\n            m.location_id,\n            m.product_knowledge_id\n          ORDER BY\n            m.moved_at,\n            m.is_dispense,\n            m.ref_id ROWS BETWEEN 1 FOLLOWING AND UNBOUNDED FOLLOWING\n        ),\n        0\n      ) AS stock_after\n    FROM\n      stock_movements m\n      LEFT JOIN current_stock cs ON cs.location_id = m.location_id\n      AND cs.product_knowledge_id = m.product_knowledge_id\n  )\nSELECT\n  st.eaushadhi_store_id AS \"STORE_ID\",\n  -- The store mapping DOES persist eAushadhi's store type, under meta.sststrTypeName\n  -- (written by storeMeta() in care_dvdms_fe's DvdmsConfigurePage). There is no\n  -- 'store_type' key in meta -- reading one is why this column came back empty.\n  st.meta ->> 'sststrTypeName' AS \"STORE_TYPE\",\n  -- The DDC counter the dispense happened at, as in KPI 2\n  l.name AS \"DDC_NAME\",\n  mrp.meta ->> 'eaushadhi_prescription_id' AS \"PRESCRIPTION_ID\",\n  (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS \"DISPENSE_DATE\",\n  uhid.value AS \"PATIENT_UHID\",\n  ab.abha_number AS \"ABHA_ID\",\n  drug.eaushadhi_drug_id AS \"DRUG_ID\",\n  pk.name AS \"PATIENT_WISE_DRUG_SENT\",\n  NULLIF(drug.brand_id, '') AS \"DRUG_BRAND_DETAILS\",\n  pr.batch ->> 'lot_number' AS \"BATCH_NUMBER\",\n  (pr.expiration_date AT TIME ZONE 'Asia/Kolkata')::DATE AS \"EXPIRY_DATE\",\n  -- Times this drug was sent to this patient, within the filtered rows\n  COUNT(*) OVER (\n    PARTITION BY\n      md.patient_id,\n      pr.product_knowledge_id\n  ) AS \"SENT_COUNT\",\n  sl.stock_after + md.quantity AS \"STORES_AVAILABLE_STOCK\",\n  qp.quantity AS \"QUANTITY_REQUESTED\",\n  md.quantity AS \"QUANTITY_SENT\",\n  sl.stock_after AS \"UPDATED_INVENTORY_QUANTITY\"\nFROM\n  emr_medicationdispense md\n  JOIN scope_loc l_s ON l_s.id = md.location_id\n  JOIN emr_facilitylocation l ON l.id = l_s.id\n  JOIN facility_facility f ON f.id = l_s.facility_id\n  JOIN scope sc ON sc.facility_id = f.id\n  JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id\n  AND inst.deleted = FALSE\n  -- STORE_ID and STORE_TYPE come from the store mapped to the DISPENSING\n  -- LOCATION, not from the institute's default store -- same rule as KPI 2.\n  -- care_dvdms_dvdmsstore is UNIQUE on (institute, location) WHERE deleted = FALSE,\n  -- so this matches at most one row; no LATERAL + LIMIT 1 is needed to hold the\n  -- fan-out at one.\n  -- LEFT, not INNER, on purpose: a DDC that dispensed but has no store mapping must\n  -- still appear. An INNER join would silently drop its rows, understating exactly\n  -- what this card reports. Those rows carry a NULL STORE_ID.\n  LEFT JOIN care_dvdms_dvdmsstore st\n    ON st.location_id = md.location_id\n    AND st.institute_id = inst.id\n    AND st.deleted = FALSE\n  JOIN emr_inventoryitem ii ON ii.id = md.item_id\n  AND ii.deleted = FALSE\n  JOIN emr_product pr ON pr.id = ii.product_id\n  AND pr.deleted = FALSE\n  JOIN emr_productknowledge pk ON pk.id = pr.product_knowledge_id\n  AND pk.deleted = FALSE\n  JOIN emr_patient p ON p.id = md.patient_id\n  AND p.deleted = FALSE\n  LEFT JOIN emr_medicationrequest mr ON mr.id = md.authorizing_request_id\n  AND mr.deleted = FALSE\n  LEFT JOIN emr_medicationrequestprescription mrp ON mrp.id = mr.prescription_id\n  AND mrp.deleted = FALSE\n  LEFT JOIN abdm_abhanumber ab ON ab.patient_id = p.id\n  AND ab.deleted = FALSE\n  LEFT JOIN stock_ledger sl ON sl.dispense_id = md.id\n  AND sl.is_dispense = 1\n  -- UHID: identifier whose config display is \"UHID\", as get_patient_uhid in care_radiology.\n  -- Read from PatientIdentifier, which backs both Patient.instance_identifiers and\n  -- Patient.facility_identifiers, so a UHID configured for the facility is found too\n  LEFT JOIN LATERAL (\n    SELECT\n      pi.value\n    FROM\n      emr_patientidentifier pi\n      JOIN emr_patientidentifierconfig c ON c.id = pi.config_id\n    WHERE\n      pi.patient_id = p.id\n      AND pi.deleted = FALSE\n      AND pi.value <> ''\n      AND LOWER(c.config ->> 'display') = 'uhid'\n      AND (\n        c.facility_id IS NULL\n        OR c.facility_id = f.id\n      )\n    ORDER BY\n      c.facility_id NULLS FIRST\n    LIMIT\n      1\n  ) uhid ON TRUE\n  -- Drug: the institute's mapping for the product, most used first (as _find_product_mapping)\n  LEFT JOIN LATERAL (\n    SELECT\n      pm.eaushadhi_drug_id,\n      dr.brand_id\n    FROM\n      care_dvdms_dvdmsproductmapping pm\n      JOIN care_dvdms_dvdmsdrug dr ON dr.id = pm.drug_id\n    WHERE\n      pm.institute_id = inst.id\n      AND pm.product_knowledge_id = pr.product_knowledge_id\n      AND pm.deleted = FALSE\n    ORDER BY\n      pm.usage_count DESC,\n      pm.modified_date DESC\n    LIMIT\n      1\n  ) drug ON TRUE\n  -- Quantity requested: dose x frequency x (duration / period), summed over dosage instructions\n  LEFT JOIN LATERAL (\n    SELECT\n      SUM(\n        (di -> 'dose_and_rate' -> 'dose_quantity' ->> 'value')::NUMERIC\n        * (di -> 'timing' -> 'repeat' ->> 'frequency')::NUMERIC\n        * (di -> 'timing' -> 'repeat' -> 'bounds_duration' ->> 'value')::NUMERIC * bu.days\n        / NULLIF((di -> 'timing' -> 'repeat' ->> 'period')::NUMERIC * pu.days, 0)\n      ) AS quantity\n    FROM\n      jsonb_array_elements(COALESCE(mr.dosage_instruction, '[]'::JSONB)) di\n      -- LEFT, not INNER, for intent only: PRN / as-needed instructions carry no `timing`\n      -- block. Either join yields the same number today (SUM skips the NULL the LEFT join\n      -- produces, just as INNER skipped the dropped row), but LEFT makes it explicit that\n      -- an un-schedulable instruction contributes nothing rather than being filtered away.\n      -- Note the result is NULL, not 0, when every instruction is PRN -- that is correct:\n      -- a PRN prescription has no fixed total quantity.\n      LEFT JOIN timing_units bu ON bu.code = di -> 'timing' -> 'repeat' -> 'bounds_duration' ->> 'unit'\n      LEFT JOIN timing_units pu ON pu.code = di -> 'timing' -> 'repeat' ->> 'period_unit'\n  ) qp ON TRUE\nWHERE\n  md.deleted = FALSE\n  AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n  -- Half-open range on the dispense timestamp; same rows as the old ::DATE test.\n  AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n  AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) < (SELECT t1 FROM win)\n  -- Optional: the DDC counter, matched by name as in KPI 7\n  [[AND l.name = {{location_name}}]]\nORDER BY\n  md.patient_id,\n  pk.name,\n  COALESCE(md.when_handed_over, md.when_prepared, md.created_date) DESC,\n  md.id DESC\nLIMIT\n  (SELECT lim FROM page)\nOFFSET\n  (SELECT off FROM page);\n",
               "template-tags": [
                 {
                   "type": "text",
@@ -2927,10 +2927,10 @@
       "action_id": null,
       "collection_authority_level": null,
       "card": {
-        "cache_invalidated_at": "2026-12-04T11:29:30.947199Z",
+        "cache_invalidated_at": "2026-12-17T04:54:27.128629Z",
         "description": null,
         "archived": false,
-        "view_count": 63,
+        "view_count": 69,
         "collection_position": null,
         "source_card_id": null,
         "table_id": null,
@@ -3156,17 +3156,17 @@
               },
               "type": {
                 "type/Number": {
-                  "skewness": 1.180957754337054,
+                  "skewness": 1.2059739189033547,
                   "min": 0,
                   "q1": 0,
                   "q3": 72,
-                  "excess-kurtosis": 0.7574113795850774,
+                  "excess-kurtosis": 0.8953115939169027,
                   "zero-fraction": 0.5,
                   "mode-fraction": 0.5,
                   "top-3-fraction": 0.75,
                   "max": 178,
-                  "sd": 65.22707588548967,
-                  "avg": 50.5
+                  "sd": 64.8832743140656,
+                  "avg": 50.125
                 }
               }
             },
@@ -3198,17 +3198,17 @@
               },
               "type": {
                 "type/Number": {
-                  "skewness": 0.9865257571548534,
+                  "skewness": 1.1021876979906733,
                   "min": 0,
                   "q1": 1,
                   "q3": 56,
-                  "excess-kurtosis": 0.2728092160225124,
+                  "excess-kurtosis": 0.4371382905182495,
                   "zero-fraction": 0.125,
                   "mode-fraction": 0.125,
                   "top-3-fraction": 0.375,
-                  "max": 140,
-                  "sd": 48.92851929090027,
-                  "avg": 49
+                  "max": 155,
+                  "sd": 54.54683439813114,
+                  "avg": 52.25
                 }
               }
             },
@@ -3240,17 +3240,17 @@
               },
               "type": {
                 "type/Number": {
-                  "skewness": 0.9247499950715506,
+                  "skewness": 0.9644416872174219,
                   "min": 0,
                   "q1": 1,
                   "q3": 102,
-                  "excess-kurtosis": -0.5974244755854627,
+                  "excess-kurtosis": -0.5566186956902106,
                   "zero-fraction": 0.125,
                   "mode-fraction": 0.125,
                   "top-3-fraction": 0.375,
-                  "max": 276,
-                  "sd": 107.02202710523795,
-                  "avg": 99.5
+                  "max": 287,
+                  "sd": 111.94761211005287,
+                  "avg": 102.375
                 }
               }
             },
@@ -3267,16 +3267,16 @@
         "collection_id": 17,
         "query_type": "native",
         "download_perms": "full",
-        "name": "Hospital Inventory Position (CARE System)  ",
+        "name": "Hospital Inventory Position (CARE System) - Cumulative ",
         "public_uuid_prefix": null,
         "document_id": null,
-        "last_used_at": "2026-12-16T06:27:53.980312Z",
+        "last_used_at": "2026-12-17T04:55:37.941891Z",
         "type": "question",
         "dimensions": null,
         "query_average_duration": 208,
         "creator_id": 13,
         "moderation_reviews": [],
-        "updated_at": "2026-12-04T11:29:30.932715Z",
+        "updated_at": "2026-12-17T04:54:27.1127Z",
         "made_public_by_id": null,
         "embedding_params": null,
         "cache_ttl": null,
@@ -3427,10 +3427,10 @@
       "action_id": null,
       "collection_authority_level": null,
       "card": {
-        "cache_invalidated_at": "2026-12-04T11:31:21.171289Z",
+        "cache_invalidated_at": "2026-12-17T04:53:51.041339Z",
         "description": null,
         "archived": false,
-        "view_count": 63,
+        "view_count": 70,
         "collection_position": null,
         "source_card_id": null,
         "table_id": null,
@@ -3695,17 +3695,17 @@
               },
               "type": {
                 "type/Number": {
-                  "skewness": -0.04134249664378146,
+                  "skewness": 0.0128917359772805,
                   "min": 0,
                   "q1": 10,
-                  "q3": 298,
-                  "excess-kurtosis": -2.2565657633363796,
+                  "q3": 309,
+                  "excess-kurtosis": -2.2311859227061417,
                   "zero-fraction": 0.1666666666666667,
                   "mode-fraction": 0.16666666666666666,
                   "top-3-fraction": 0.5,
-                  "max": 305,
-                  "sd": 136.03185901349238,
-                  "avg": 154.66666666666666
+                  "max": 317,
+                  "sd": 141.04006522970695,
+                  "avg": 158.5
                 }
               }
             },
@@ -3779,17 +3779,17 @@
               },
               "type": {
                 "type/Number": {
-                  "skewness": 0.981793292219503,
+                  "skewness": 0.9792362256559526,
                   "min": 0,
                   "q1": 0,
-                  "q3": 244,
-                  "excess-kurtosis": -1.7248724024895479,
+                  "q3": 256,
+                  "excess-kurtosis": -1.74574920246602,
                   "zero-fraction": 0.5,
                   "mode-fraction": 0.5,
                   "top-3-fraction": 0.8333333333333334,
-                  "max": 276,
-                  "sd": 132.51062850453417,
-                  "avg": 89.66666666666666
+                  "max": 287,
+                  "sd": 138.40195085330265,
+                  "avg": 93.5
                 }
               }
             },
@@ -3806,16 +3806,16 @@
         "collection_id": 17,
         "query_type": "native",
         "download_perms": "full",
-        "name": "Drug Receipt, Patient Dispensing and Available Inventory  ",
+        "name": "Drug Receipt, Patient Dispensing and Available Inventory -  Cumulative",
         "public_uuid_prefix": null,
         "document_id": null,
-        "last_used_at": "2026-12-16T06:27:53.980312Z",
+        "last_used_at": "2026-12-17T04:55:37.941891Z",
         "type": "question",
         "dimensions": null,
         "query_average_duration": 229,
         "creator_id": 13,
         "moderation_reviews": [],
-        "updated_at": "2026-12-04T11:31:21.129328Z",
+        "updated_at": "2026-12-17T04:53:51.02501Z",
         "made_public_by_id": null,
         "embedding_params": null,
         "cache_ttl": null,
@@ -3966,10 +3966,10 @@
       "action_id": null,
       "collection_authority_level": null,
       "card": {
-        "cache_invalidated_at": "2026-12-04T11:21:12.652681Z",
+        "cache_invalidated_at": "2026-12-17T04:52:45.102417Z",
         "description": null,
         "archived": false,
-        "view_count": 61,
+        "view_count": 68,
         "collection_position": null,
         "source_card_id": null,
         "table_id": null,
@@ -3995,19 +3995,19 @@
             "display_name": "STORE_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 8,
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4034,15 +4034,15 @@
             "display_name": "TRANSFER_DATE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/DateTime": {
-                  "earliest": null,
-                  "latest": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "earliest": "2026-12-04",
+                  "latest": "2026-12-04",
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4069,19 +4069,19 @@
             "display_name": "FROM_STORE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 10,
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4108,19 +4108,19 @@
             "display_name": "TO_STORE",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 10,
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4147,19 +4147,19 @@
             "display_name": "PRODUCT",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 22.5,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4186,19 +4186,19 @@
             "display_name": "DRUG_NAME",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 39,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4225,22 +4225,22 @@
             "display_name": "QUANTITY",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
                   "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "min": 10,
+                  "q1": 10,
+                  "q3": 15,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1,
+                  "max": 15,
+                  "sd": 3.5355339059327378,
+                  "avg": 12.5
                 }
               }
             },
@@ -4267,19 +4267,19 @@
             "display_name": "BATCH_NO",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 11.5,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4306,15 +4306,15 @@
             "display_name": "EXPIRY",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 1,
+                "nil%": 0
               },
               "type": {
                 "type/DateTime": {
-                  "earliest": null,
-                  "latest": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "earliest": "2029-10-31",
+                  "latest": "2029-10-31",
+                  "mode-fraction": 1,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4341,19 +4341,19 @@
             "display_name": "DRUG_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 8,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4380,19 +4380,19 @@
             "display_name": "DRUG_BRAND_ID",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Text": {
-                  "percent-json": null,
-                  "percent-url": null,
-                  "percent-email": null,
-                  "percent-state": null,
-                  "percent-blank": null,
-                  "average-length": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null
+                  "percent-json": 0,
+                  "percent-url": 0,
+                  "percent-email": 0,
+                  "percent-state": 0,
+                  "percent-blank": 0,
+                  "average-length": 8,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1
                 }
               }
             },
@@ -4419,22 +4419,22 @@
             "display_name": "FROM_STORE_INVENTORY_STOCK_COUNT_BEFORE_TRANSACTION",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
                   "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "min": 119,
+                  "q1": 119,
+                  "q3": 198,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1,
+                  "max": 198,
+                  "sd": 55.86143571373726,
+                  "avg": 158.5
                 }
               }
             },
@@ -4461,22 +4461,22 @@
             "display_name": "FROM_STORE_INVENTORY_STOCK_COUNT_AFTER_TRANSACTION",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
                   "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "min": 104,
+                  "q1": 104,
+                  "q3": 188,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1,
+                  "max": 188,
+                  "sd": 59.39696961966999,
+                  "avg": 146
                 }
               }
             },
@@ -4503,22 +4503,22 @@
             "display_name": "TO_STORE_INVENTORY_STOCK_COUNT_BEFORE_TRANSACTION",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
                   "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "min": 38,
+                  "q1": 38,
+                  "q3": 90,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1,
+                  "max": 90,
+                  "sd": 36.76955262170047,
+                  "avg": 64
                 }
               }
             },
@@ -4545,22 +4545,22 @@
             "display_name": "TO_STORE_INVENTORY_STOCK_COUNT_AFTER_TRANSACTION",
             "fingerprint": {
               "global": {
-                "distinct-count": 0,
-                "nil%": null
+                "distinct-count": 2,
+                "nil%": 0
               },
               "type": {
                 "type/Number": {
                   "skewness": null,
-                  "min": null,
-                  "q1": null,
-                  "q3": null,
+                  "min": 53,
+                  "q1": 53,
+                  "q3": 100,
                   "excess-kurtosis": null,
-                  "zero-fraction": null,
-                  "mode-fraction": null,
-                  "top-3-fraction": null,
-                  "max": null,
-                  "sd": null,
-                  "avg": null
+                  "zero-fraction": 0,
+                  "mode-fraction": 0.5,
+                  "top-3-fraction": 1,
+                  "max": 100,
+                  "sd": 33.23401871576773,
+                  "avg": 76.5
                 }
               }
             },
@@ -4577,24 +4577,24 @@
         "collection_id": 17,
         "query_type": "native",
         "download_perms": "full",
-        "name": "Internal Transfers  ",
+        "name": "Internal Transfers - Daily  ",
         "public_uuid_prefix": null,
         "document_id": null,
-        "last_used_at": "2026-12-16T06:27:53.980312Z",
+        "last_used_at": "2026-12-17T04:55:37.941891Z",
         "type": "question",
         "dimensions": null,
-        "query_average_duration": 172,
+        "query_average_duration": null,
         "creator_id": 13,
         "moderation_reviews": [],
-        "updated_at": "2026-12-04T11:21:12.644038Z",
+        "updated_at": "2026-12-17T04:52:45.084172Z",
         "made_public_by_id": null,
         "embedding_params": null,
         "cache_ttl": null,
         "dataset_query": {
           "stages": [
             {
+              "native": "-- KPI 7: Internal Transfers\nWITH\n  -- PARAMETERS -- all optional, each with a default:\n  --   transfer_date blank -> today in Asia/Kolkata\n  --   store_id      blank -> every facility with a live institute mapping;\n  --                 a MAIN store id -> that facility alone\n  --   row_offset    blank -> 0  (page size is fixed at 1000, not a parameter)\n  -- The [[ ]] brackets are what make a parameter optional. Nothing below may name a\n  -- variable outside one of these blocks -- comments included -- or Metabase marks it\n  -- required again and the default never applies.\n  params AS (\n    SELECT\n      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS transfer_date\n    FROM\n      (\n        SELECT\n          NULL::DATE AS d\n        [[UNION ALL SELECT {{transfer_date}}::DATE]]\n      ) supplied\n  ),\n  -- The reporting day as a half-open timestamp range, so the date comparisons below\n  -- are ranges over a column instead of a function wrapped around one.\n  win AS (\n    SELECT\n      p.transfer_date AS report_date,\n      (p.transfer_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t0,\n      (p.transfer_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t1\n    FROM\n      params p\n  ),\n  -- Paging. The page size is fixed at 1000 here and is deliberately NOT a\n  -- parameter, so a caller cannot widen it; only the offset is exposed. OFFSET\n  -- without a stable sort repeats and skips rows between pages, so every ORDER BY\n  -- below ends on a unique tiebreaker.\n  page AS (\n    SELECT\n      1000::BIGINT AS lim,\n      COALESCE(MAX(off), 0)::BIGINT AS off\n    FROM\n      (\n        SELECT\n          NULL::BIGINT AS off\n        [[UNION ALL SELECT {{row_offset}}::BIGINT]]\n      ) supplied\n  ),\n  -- Facility scope, resolved ONCE and before any scan -- this is the whole point of\n  -- the rewrite. Two rules, in order:\n  --   1. a store id names ONE facility, and only through its MAIN (is_default)\n  --      store; a sub-store id matches no facility and the card comes back empty.\n  --   2. no store id -> every facility that has a live DVDMS institute mapping.\n  --      The join to the institute is INNER, so an unmapped facility is never in\n  --      scope and no card can return its data by default.\n  scope AS (\n    SELECT\n      f.id AS facility_id,\n      i.id AS institute_id\n    FROM\n      facility_facility f\n      JOIN care_dvdms_dvdmsinstitute i ON i.facility_id = f.id\n      AND i.deleted = FALSE\n    WHERE\n      f.deleted = FALSE\n      AND f.is_active = TRUE\n      AND f.is_public = TRUE\n      [[AND i.id IN (\n        SELECT\n          s.institute_id\n        FROM\n          care_dvdms_dvdmsstore s\n        WHERE\n          s.deleted = FALSE\n          AND s.is_default = TRUE\n          AND s.eaushadhi_store_id = {{store_id}}\n      )]]\n  ),\n  -- Every location of every facility in scope. emr_facilitylocation.facility_id and\n  -- emr_medicationdispense.location_id are both indexed, so this CTE is what lets the\n  -- scans below use an index instead of reading the whole table.\n  scope_loc AS (\n    SELECT\n      l.id,\n      l.facility_id,\n      l.name\n    FROM\n      emr_facilitylocation l\n      JOIN scope sc ON sc.facility_id = l.facility_id\n    WHERE\n      l.deleted = FALSE\n  ),\n  -- NOTE: the ledger CTEs below deliberately mirror\n  -- care/emr/resources/inventory/inventory_item/sync_inventory_item.py, which is what\n  -- computes emr_inventoryitem.net_content. Do NOT add `deleted = FALSE` filters or\n  -- change the status predicates in isolation: current_stock is anchored on net_content,\n  -- so any rule that differs from sync_inventory_item makes every stock_after wrong.\n  stock_movements AS (\n    -- Deliveries into a location\n    SELECT\n      o.destination_id AS location_id,\n      pr.product_knowledge_id,\n      COALESCE(sd.supplied_item_quantity, 0) AS quantity,\n      sd.created_date AS moved_at,\n      'delivery_in' AS movement,\n      sd.id AS ref_id\n    FROM\n      emr_supplydelivery sd\n      JOIN emr_deliveryorder o ON o.id = sd.order_id\n      LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n      JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n    WHERE\n      sd.deleted = FALSE\n      AND sd.status = 'completed'\n      AND sd.created_date >= (SELECT t0 FROM win)\n      AND o.destination_id IN (SELECT id FROM scope_loc)\n    UNION ALL\n    -- Deliveries out of a location\n    SELECT\n      o.origin_id,\n      pr.product_knowledge_id,\n      -COALESCE(sd.supplied_item_quantity, 0),\n      sd.created_date,\n      'delivery_out',\n      sd.id\n    FROM\n      emr_supplydelivery sd\n      JOIN emr_deliveryorder o ON o.id = sd.order_id\n      LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n      JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n    WHERE\n      sd.deleted = FALSE\n      -- sync_inventory_item subtracts outgoing stock at in_progress AND completed,\n      -- so net_content already reflects in-flight transfers out of the origin.\n      AND sd.status IN ('in_progress', 'completed')\n      AND o.origin_id IS NOT NULL\n      AND sd.created_date >= (SELECT t0 FROM win)\n      AND o.origin_id IN (SELECT id FROM scope_loc)\n    UNION ALL\n    -- Dispenses from a location\n    SELECT\n      md.location_id,\n      pr.product_knowledge_id,\n      -md.quantity,\n      COALESCE(md.when_handed_over, md.when_prepared, md.created_date),\n      'dispense',\n      md.id\n    FROM\n      emr_medicationdispense md\n      JOIN emr_inventoryitem ii ON ii.id = md.item_id\n      JOIN emr_product pr ON pr.id = ii.product_id\n    WHERE\n      md.deleted = FALSE\n      AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n      AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n      AND md.location_id IN (SELECT id FROM scope_loc)\n  ),\n  current_stock AS (\n    SELECT\n      ii.location_id,\n      pr.product_knowledge_id,\n      SUM(ii.net_content) AS quantity\n    FROM\n      emr_inventoryitem ii\n      JOIN emr_product pr ON pr.id = ii.product_id\n    WHERE\n      ii.deleted = FALSE\n      AND ii.location_id IN (SELECT id FROM scope_loc)\n    GROUP BY\n      ii.location_id,\n      pr.product_knowledge_id\n  ),\n  stock_ledger AS (\n    -- Opening stock is not always recorded as a delivery, so instead of summing up from\n    -- zero, start at today's stock and undo every movement after the row; that gives\n    -- the location's stock just after the row's movement\n    SELECT\n      m.ref_id,\n      m.movement,\n      COALESCE(cs.quantity, 0) - COALESCE(\n        SUM(m.quantity) OVER (\n          PARTITION BY\n            m.location_id,\n            m.product_knowledge_id\n          ORDER BY\n            m.moved_at,\n            m.movement,\n            m.ref_id ROWS BETWEEN 1 FOLLOWING AND UNBOUNDED FOLLOWING\n        ),\n        0\n      ) AS stock_after\n    FROM\n      stock_movements m\n      LEFT JOIN current_stock cs ON cs.location_id = m.location_id\n      AND cs.product_knowledge_id = m.product_knowledge_id\n  )\nSELECT\n  st.eaushadhi_store_id AS \"STORE_ID\",\n  (sd.created_date AT TIME ZONE 'Asia/Kolkata')::DATE AS \"TRANSFER_DATE\",\n  -- Both sides are named as DVDMS names them, not as CARE does: each is the\n  -- eaushadhi_store_name of the store that side's LOCATION is mapped to. NULL when\n  -- that location has no store mapping -- a blank cell here means \"unmapped\", it does\n  -- not mean the transfer did not happen. See the join below.\n  fst.eaushadhi_store_name AS \"FROM_STORE\",\n  tst.eaushadhi_store_name AS \"TO_STORE\",\n  pk.name AS \"PRODUCT\",\n  drug.name AS \"DRUG_NAME\",\n  sd.supplied_item_quantity AS \"QUANTITY\",\n  pr.batch ->> 'lot_number' AS \"BATCH_NO\",\n  (pr.expiration_date AT TIME ZONE 'Asia/Kolkata')::DATE AS \"EXPIRY\",\n  drug.eaushadhi_drug_id AS \"DRUG_ID\",\n  NULLIF(drug.brand_id, '') AS \"DRUG_BRAND_ID\",\n  slo.stock_after + COALESCE(sd.supplied_item_quantity, 0) AS \"FROM_STORE_INVENTORY_STOCK_COUNT_BEFORE_TRANSACTION\",\n  slo.stock_after AS \"FROM_STORE_INVENTORY_STOCK_COUNT_AFTER_TRANSACTION\",\n  sli.stock_after - COALESCE(sd.supplied_item_quantity, 0) AS \"TO_STORE_INVENTORY_STOCK_COUNT_BEFORE_TRANSACTION\",\n  sli.stock_after AS \"TO_STORE_INVENTORY_STOCK_COUNT_AFTER_TRANSACTION\"\nFROM\n  emr_supplydelivery sd\n  JOIN emr_deliveryorder o ON o.id = sd.order_id\n  AND o.deleted = FALSE\n  JOIN emr_facilitylocation fl ON fl.id = o.origin_id\n  AND fl.deleted = FALSE\n  -- A transfer: origin and destination both in the same facility\n  JOIN emr_facilitylocation tl ON tl.id = o.destination_id\n  AND tl.deleted = FALSE\n  AND tl.facility_id = fl.facility_id\n  JOIN facility_facility f ON f.id = fl.facility_id\n  JOIN scope sc ON sc.facility_id = f.id\n  JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id\n  AND inst.deleted = FALSE\n  -- The facility's store (default first), as in KPI 1\n  JOIN LATERAL (\n    SELECT\n      s2.eaushadhi_store_id\n    FROM\n      care_dvdms_dvdmsstore s2\n    WHERE\n      s2.institute_id = inst.id\n      AND s2.deleted = FALSE\n    ORDER BY\n      s2.is_default DESC,\n      s2.id\n    LIMIT\n      1\n  ) st ON TRUE\n  -- The DVDMS store each SIDE of the transfer is mapped to, resolved from the\n  -- location itself -- the same rule as KPI 2/3/4. care_dvdms_dvdmsstore is UNIQUE on\n  -- (institute, location) WHERE deleted = FALSE, so each of these matches at most one\n  -- row and neither can fan one transfer out into duplicate rows.\n  -- LEFT, not INNER, on purpose: an unmapped location must not make the whole transfer\n  -- vanish from the card. Its DVDMS name simply comes back NULL while the CARE\n  -- location name beside it still identifies the side.\n  LEFT JOIN care_dvdms_dvdmsstore fst\n    ON fst.location_id = fl.id\n    AND fst.institute_id = inst.id\n    AND fst.deleted = FALSE\n  LEFT JOIN care_dvdms_dvdmsstore tst\n    ON tst.location_id = tl.id\n    AND tst.institute_id = inst.id\n    AND tst.deleted = FALSE\n  LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n  AND sii.deleted = FALSE\n  JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n  AND pr.deleted = FALSE\n  JOIN emr_productknowledge pk ON pk.id = pr.product_knowledge_id\n  AND pk.deleted = FALSE\n  LEFT JOIN stock_ledger slo ON slo.ref_id = sd.id\n  AND slo.movement = 'delivery_out'\n  LEFT JOIN stock_ledger sli ON sli.ref_id = sd.id\n  AND sli.movement = 'delivery_in'\n  -- Drug: the institute's mapping for the product, most used first (as _find_product_mapping)\n  LEFT JOIN LATERAL (\n    SELECT\n      pm.eaushadhi_drug_id,\n      dr.name,\n      dr.brand_id\n    FROM\n      care_dvdms_dvdmsproductmapping pm\n      JOIN care_dvdms_dvdmsdrug dr ON dr.id = pm.drug_id\n    WHERE\n      pm.institute_id = inst.id\n      AND pm.product_knowledge_id = pr.product_knowledge_id\n      AND pm.deleted = FALSE\n    ORDER BY\n      pm.usage_count DESC,\n      pm.modified_date DESC\n    LIMIT\n      1\n  ) drug ON TRUE\nWHERE\n  sd.deleted = FALSE\n  AND sd.status = 'completed'\n  -- Half-open range on sd.created_date, which is indexed, so this is the\n  -- predicate that drives the scan rather than a filter applied after it.\n  AND sd.created_date >= (SELECT t0 FROM win)\n  AND sd.created_date < (SELECT t1 FROM win)\n  -- Matches either side of the transfer. Both namespaces are accepted on purpose:\n  -- FROM_STORE / TO_STORE now display the DVDMS store name, so filtering had to accept\n  -- the value a reader can actually see on the card, while the CARE location names\n  -- stay matchable so saved filters and older links keep working.\n  [[AND {{location_name}} IN (fl.name, tl.name, fst.eaushadhi_store_name, tst.eaushadhi_store_name)]]\nORDER BY\n  sd.created_date DESC,\n  sd.id DESC\nLIMIT\n  (SELECT lim FROM page)\nOFFSET\n  (SELECT off FROM page);\n",
               "lib/type": "mbql.stage/native",
-              "native": "-- KPI 7: Internal Transfers\nWITH\n  -- PARAMETERS -- all optional, each with a default:\n  --   transfer_date blank -> today in Asia/Kolkata\n  --   store_id      blank -> every facility with a live institute mapping;\n  --                 a MAIN store id -> that facility alone\n  --   row_offset    blank -> 0  (page size is fixed at 1000, not a parameter)\n  -- The [[ ]] brackets are what make a parameter optional. Nothing below may name a\n  -- variable outside one of these blocks -- comments included -- or Metabase marks it\n  -- required again and the default never applies.\n  params AS (\n    SELECT\n      COALESCE(MAX(d), (NOW() AT TIME ZONE 'Asia/Kolkata')::DATE) AS transfer_date\n    FROM\n      (\n        SELECT\n          NULL::DATE AS d\n        [[UNION ALL SELECT {{transfer_date}}::DATE]]\n      ) supplied\n  ),\n  -- The reporting day as a half-open timestamp range, so the date comparisons below\n  -- are ranges over a column instead of a function wrapped around one.\n  win AS (\n    SELECT\n      p.transfer_date AS report_date,\n      (p.transfer_date)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t0,\n      (p.transfer_date + 1)::TIMESTAMP AT TIME ZONE 'Asia/Kolkata' AS t1\n    FROM\n      params p\n  ),\n  -- Paging. The page size is fixed at 1000 here and is deliberately NOT a\n  -- parameter, so a caller cannot widen it; only the offset is exposed. OFFSET\n  -- without a stable sort repeats and skips rows between pages, so every ORDER BY\n  -- below ends on a unique tiebreaker.\n  page AS (\n    SELECT\n      1000::BIGINT AS lim,\n      COALESCE(MAX(off), 0)::BIGINT AS off\n    FROM\n      (\n        SELECT\n          NULL::BIGINT AS off\n        [[UNION ALL SELECT {{row_offset}}::BIGINT]]\n      ) supplied\n  ),\n  -- Facility scope, resolved ONCE and before any scan -- this is the whole point of\n  -- the rewrite. Two rules, in order:\n  --   1. a store id names ONE facility, and only through its MAIN (is_default)\n  --      store; a sub-store id matches no facility and the card comes back empty.\n  --   2. no store id -> every facility that has a live DVDMS institute mapping.\n  --      The join to the institute is INNER, so an unmapped facility is never in\n  --      scope and no card can return its data by default.\n  scope AS (\n    SELECT\n      f.id AS facility_id,\n      i.id AS institute_id\n    FROM\n      facility_facility f\n      JOIN care_dvdms_dvdmsinstitute i ON i.facility_id = f.id\n      AND i.deleted = FALSE\n    WHERE\n      f.deleted = FALSE\n      AND f.is_active = TRUE\n      AND f.is_public = TRUE\n      [[AND i.id IN (\n        SELECT\n          s.institute_id\n        FROM\n          care_dvdms_dvdmsstore s\n        WHERE\n          s.deleted = FALSE\n          AND s.is_default = TRUE\n          AND s.eaushadhi_store_id = {{store_id}}\n      )]]\n  ),\n  -- Every location of every facility in scope. emr_facilitylocation.facility_id and\n  -- emr_medicationdispense.location_id are both indexed, so this CTE is what lets the\n  -- scans below use an index instead of reading the whole table.\n  scope_loc AS (\n    SELECT\n      l.id,\n      l.facility_id,\n      l.name\n    FROM\n      emr_facilitylocation l\n      JOIN scope sc ON sc.facility_id = l.facility_id\n    WHERE\n      l.deleted = FALSE\n  ),\n  -- NOTE: the ledger CTEs below deliberately mirror\n  -- care/emr/resources/inventory/inventory_item/sync_inventory_item.py, which is what\n  -- computes emr_inventoryitem.net_content. Do NOT add `deleted = FALSE` filters or\n  -- change the status predicates in isolation: current_stock is anchored on net_content,\n  -- so any rule that differs from sync_inventory_item makes every stock_after wrong.\n  stock_movements AS (\n    -- Deliveries into a location\n    SELECT\n      o.destination_id AS location_id,\n      pr.product_knowledge_id,\n      COALESCE(sd.supplied_item_quantity, 0) AS quantity,\n      sd.created_date AS moved_at,\n      'delivery_in' AS movement,\n      sd.id AS ref_id\n    FROM\n      emr_supplydelivery sd\n      JOIN emr_deliveryorder o ON o.id = sd.order_id\n      LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n      JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n    WHERE\n      sd.deleted = FALSE\n      AND sd.status = 'completed'\n      AND sd.created_date >= (SELECT t0 FROM win)\n      AND o.destination_id IN (SELECT id FROM scope_loc)\n    UNION ALL\n    -- Deliveries out of a location\n    SELECT\n      o.origin_id,\n      pr.product_knowledge_id,\n      -COALESCE(sd.supplied_item_quantity, 0),\n      sd.created_date,\n      'delivery_out',\n      sd.id\n    FROM\n      emr_supplydelivery sd\n      JOIN emr_deliveryorder o ON o.id = sd.order_id\n      LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n      JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n    WHERE\n      sd.deleted = FALSE\n      -- sync_inventory_item subtracts outgoing stock at in_progress AND completed,\n      -- so net_content already reflects in-flight transfers out of the origin.\n      AND sd.status IN ('in_progress', 'completed')\n      AND o.origin_id IS NOT NULL\n      AND sd.created_date >= (SELECT t0 FROM win)\n      AND o.origin_id IN (SELECT id FROM scope_loc)\n    UNION ALL\n    -- Dispenses from a location\n    SELECT\n      md.location_id,\n      pr.product_knowledge_id,\n      -md.quantity,\n      COALESCE(md.when_handed_over, md.when_prepared, md.created_date),\n      'dispense',\n      md.id\n    FROM\n      emr_medicationdispense md\n      JOIN emr_inventoryitem ii ON ii.id = md.item_id\n      JOIN emr_product pr ON pr.id = ii.product_id\n    WHERE\n      md.deleted = FALSE\n      AND md.status NOT IN ('cancelled', 'entered_in_error', 'stopped', 'declined')\n      AND COALESCE(md.when_handed_over, md.when_prepared, md.created_date) >= (SELECT t0 FROM win)\n      AND md.location_id IN (SELECT id FROM scope_loc)\n  ),\n  current_stock AS (\n    SELECT\n      ii.location_id,\n      pr.product_knowledge_id,\n      SUM(ii.net_content) AS quantity\n    FROM\n      emr_inventoryitem ii\n      JOIN emr_product pr ON pr.id = ii.product_id\n    WHERE\n      ii.deleted = FALSE\n      AND ii.location_id IN (SELECT id FROM scope_loc)\n    GROUP BY\n      ii.location_id,\n      pr.product_knowledge_id\n  ),\n  stock_ledger AS (\n    -- Opening stock is not always recorded as a delivery, so instead of summing up from\n    -- zero, start at today's stock and undo every movement after the row; that gives\n    -- the location's stock just after the row's movement\n    SELECT\n      m.ref_id,\n      m.movement,\n      COALESCE(cs.quantity, 0) - COALESCE(\n        SUM(m.quantity) OVER (\n          PARTITION BY\n            m.location_id,\n            m.product_knowledge_id\n          ORDER BY\n            m.moved_at,\n            m.movement,\n            m.ref_id ROWS BETWEEN 1 FOLLOWING AND UNBOUNDED FOLLOWING\n        ),\n        0\n      ) AS stock_after\n    FROM\n      stock_movements m\n      LEFT JOIN current_stock cs ON cs.location_id = m.location_id\n      AND cs.product_knowledge_id = m.product_knowledge_id\n  )\nSELECT\n  st.eaushadhi_store_id AS \"STORE_ID\",\n  (sd.created_date AT TIME ZONE 'Asia/Kolkata')::DATE AS \"TRANSFER_DATE\",\n  fl.name AS \"FROM_STORE\",\n  tl.name AS \"TO_STORE\",\n  pk.name AS \"PRODUCT\",\n  drug.name AS \"DRUG_NAME\",\n  sd.supplied_item_quantity AS \"QUANTITY\",\n  pr.batch ->> 'lot_number' AS \"BATCH_NO\",\n  (pr.expiration_date AT TIME ZONE 'Asia/Kolkata')::DATE AS \"EXPIRY\",\n  drug.eaushadhi_drug_id AS \"DRUG_ID\",\n  NULLIF(drug.brand_id, '') AS \"DRUG_BRAND_ID\",\n  slo.stock_after + COALESCE(sd.supplied_item_quantity, 0) AS \"FROM_STORE_INVENTORY_STOCK_COUNT_BEFORE_TRANSACTION\",\n  slo.stock_after AS \"FROM_STORE_INVENTORY_STOCK_COUNT_AFTER_TRANSACTION\",\n  sli.stock_after - COALESCE(sd.supplied_item_quantity, 0) AS \"TO_STORE_INVENTORY_STOCK_COUNT_BEFORE_TRANSACTION\",\n  sli.stock_after AS \"TO_STORE_INVENTORY_STOCK_COUNT_AFTER_TRANSACTION\"\nFROM\n  emr_supplydelivery sd\n  JOIN emr_deliveryorder o ON o.id = sd.order_id\n  AND o.deleted = FALSE\n  JOIN emr_facilitylocation fl ON fl.id = o.origin_id\n  AND fl.deleted = FALSE\n  -- A transfer: origin and destination both in the same facility\n  JOIN emr_facilitylocation tl ON tl.id = o.destination_id\n  AND tl.deleted = FALSE\n  AND tl.facility_id = fl.facility_id\n  JOIN facility_facility f ON f.id = fl.facility_id\n  JOIN scope sc ON sc.facility_id = f.id\n  JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id\n  AND inst.deleted = FALSE\n  -- The facility's store (default first), as in KPI 1\n  JOIN LATERAL (\n    SELECT\n      s2.eaushadhi_store_id\n    FROM\n      care_dvdms_dvdmsstore s2\n    WHERE\n      s2.institute_id = inst.id\n      AND s2.deleted = FALSE\n    ORDER BY\n      s2.is_default DESC,\n      s2.id\n    LIMIT\n      1\n  ) st ON TRUE\n  LEFT JOIN emr_inventoryitem sii ON sii.id = sd.supplied_inventory_item_id\n  AND sii.deleted = FALSE\n  JOIN emr_product pr ON pr.id = COALESCE(sd.supplied_item_id, sii.product_id)\n  AND pr.deleted = FALSE\n  JOIN emr_productknowledge pk ON pk.id = pr.product_knowledge_id\n  AND pk.deleted = FALSE\n  LEFT JOIN stock_ledger slo ON slo.ref_id = sd.id\n  AND slo.movement = 'delivery_out'\n  LEFT JOIN stock_ledger sli ON sli.ref_id = sd.id\n  AND sli.movement = 'delivery_in'\n  -- Drug: the institute's mapping for the product, most used first (as _find_product_mapping)\n  LEFT JOIN LATERAL (\n    SELECT\n      pm.eaushadhi_drug_id,\n      dr.name,\n      dr.brand_id\n    FROM\n      care_dvdms_dvdmsproductmapping pm\n      JOIN care_dvdms_dvdmsdrug dr ON dr.id = pm.drug_id\n    WHERE\n      pm.institute_id = inst.id\n      AND pm.product_knowledge_id = pr.product_knowledge_id\n      AND pm.deleted = FALSE\n    ORDER BY\n      pm.usage_count DESC,\n      pm.modified_date DESC\n    LIMIT\n      1\n  ) drug ON TRUE\nWHERE\n  sd.deleted = FALSE\n  AND sd.status = 'completed'\n  -- Half-open range on sd.created_date, which is indexed, so this is the\n  -- predicate that drives the scan rather than a filter applied after it.\n  AND sd.created_date >= (SELECT t0 FROM win)\n  AND sd.created_date < (SELECT t1 FROM win)\n  -- Matches either side of the transfer, as in the existing card\n  [[AND {{location_name}} IN (fl.name, tl.name)]]\nORDER BY\n  sd.created_date DESC,\n  sd.id DESC\nLIMIT\n  (SELECT lim FROM page)\nOFFSET\n  (SELECT off FROM page);\n",
               "template-tags": [
                 {
                   "type": "text",
@@ -4794,7 +4794,7 @@
     ]
   },
   "id": 11,
-  "last_viewed_at": "2026-12-16T06:27:53.738771Z",
+  "last_viewed_at": "2026-12-17T05:02:42.038267Z",
   "position": null,
   "archived_directly": false,
   "entity_id": "SqOZgaErqx0Pa7FDo51EA",
