@@ -203,12 +203,14 @@ WITH
   )
 SELECT
   st.eaushadhi_store_id AS "STORE_ID",
+  st.eaushadhi_store_name AS "STORE_NAME",
   -- The store mapping DOES persist eAushadhi's store type, under meta.sststrTypeName
   -- (written by storeMeta() in care_dvdms_fe's DvdmsConfigurePage). There is no
   -- 'store_type' key in meta -- reading one is why this column came back empty.
   st.meta ->> 'sststrTypeName' AS "STORE_TYPE",
   -- The DDC counter the dispense happened at, as in KPI 2
   l.name AS "DDC_NAME",
+  f.name AS "FACILITY_NAME",
   mrp.meta ->> 'eaushadhi_prescription_id' AS "PRESCRIPTION_ID",
   (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS "DISPENSE_DATE",
   uhid.value AS "PATIENT_UHID",
@@ -236,7 +238,7 @@ FROM
   JOIN scope sc ON sc.facility_id = f.id
   JOIN care_dvdms_dvdmsinstitute inst ON inst.id = sc.institute_id
   AND inst.deleted = FALSE
-  -- STORE_ID and STORE_TYPE come from the store mapped to the DISPENSING
+  -- STORE_ID, STORE_NAME and STORE_TYPE come from the store mapped to the DISPENSING
   -- LOCATION, not from the institute's default store -- same rule as KPI 2.
   -- care_dvdms_dvdmsstore is UNIQUE on (institute, location) WHERE deleted = FALSE,
   -- so this matches at most one row; no LATERAL + LIMIT 1 is needed to hold the

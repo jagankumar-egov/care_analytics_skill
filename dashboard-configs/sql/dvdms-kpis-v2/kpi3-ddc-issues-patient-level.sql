@@ -98,6 +98,7 @@ SELECT
   st.meta ->> 'sststrTypeName' AS "STORE_TYPE",
   -- The DDC counter the dispense happened at, as in KPI 2
   l.name AS "DDC_NAME",
+  f.name AS "FACILITY_NAME",
   mrp.meta ->> 'eaushadhi_prescription_id' AS "PRESCRIPTION_ID",
   (MIN(COALESCE(mr.authored_on, mrp.created_date)) AT TIME ZONE 'Asia/Kolkata')::DATE AS "PRESCRIPTION_DATE",
   (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS "DISPENSE_DATE",
@@ -192,8 +193,9 @@ GROUP BY
   st.eaushadhi_store_id,
   st.eaushadhi_store_name,
   st.meta,
-  -- l.id is the PK, so l.name comes along by functional dependency
+  -- l.id and f.id are the PKs, so l.name and f.name come along by functional dependency
   l.id,
+  f.id,
   mrp.id,
   p.id,
   uhid.value,
