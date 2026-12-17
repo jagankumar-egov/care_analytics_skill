@@ -53,7 +53,6 @@ WITH
   scope AS (
     SELECT
       f.id AS facility_id,
-      f.name AS facility_name,
       i.id AS institute_id
     FROM
       facility_facility f
@@ -81,7 +80,6 @@ WITH
     SELECT
       l.id,
       l.facility_id,
-      sc.facility_name,
       l.name
     FROM
       emr_facilitylocation l
@@ -104,13 +102,12 @@ WITH
       st.id AS store_pk,
       st.eaushadhi_store_id,
       st.eaushadhi_store_name,
-      -- eAushadhi's store type (sststrTypeName) is only read from the lookup API to
-      -- group the store picker; the store mapping never persists it, so STORE_TYPE
-      -- stays NULL until that mapping writes the type into meta.
+      -- The store mapping DOES persist eAushadhi's store type, under meta.sststrTypeName
+      -- (written by storeMeta() in care_dvdms_fe's DvdmsConfigurePage). NULL only for a
+      -- mapping created without it.
       st.meta ->> 'sststrTypeName' AS store_type,
       md.location_id,
       l.name AS location_name,
-      l.facility_name,
       md.created_by_id,
       (COALESCE(md.when_handed_over, md.when_prepared, md.created_date) AT TIME ZONE 'Asia/Kolkata')::DATE AS dispense_date
     FROM
@@ -157,7 +154,6 @@ SELECT
   d.eaushadhi_store_name AS "STORE_NAME",
   d.store_type AS "STORE_TYPE",
   d.location_name AS "DDC_NAME",
-  d.facility_name AS "FACILITY_NAME",
   u.username AS "USER_ID",
   -- Falls back to the username for accounts with no first/last name
   COALESCE(NULLIF(TRIM(CONCAT_WS(' ', u.first_name, u.last_name)), ''), u.username) AS "USER_NAME",
@@ -179,12 +175,10 @@ GROUP BY
   d.store_type,
   d.location_id,
   d.location_name,
-  d.facility_name,
   u.id,
   au.created_by_id,
   d.dispense_date
 ORDER BY
-  "FACILITY_NAME",
   "STORE_NAME",
   "DDC_NAME",
   "DISPENSE_DATE" DESC,
